@@ -20,4 +20,4 @@
 
 # List of news channels in india
 1. Republic TV|reporter|![![reporter](https://www.exchange4media.com/news-photo/1503314538_eoxC6J_70147.jpg)]
-1. Times Now
+1. Times Now|reporter2|![![reporter2](https://pbs.twimg.com/media/DNxAWcTWsAEDTDC.jpg)]
