@@ -9,9 +9,9 @@
 
 
 
-|Sno|Movie name|Actor|
-|--|--|--|
-|1|Super 30|Hrithik Roshan|https://assets.gqindia.com/photos/5cdc0c2b62fe40251383f7fd/16:9/w_1920,c_limit/URI-top-image.jpg|
+|Sno|Movie name|Actor|Image|
+|--|--|--|--|
+|1|Super 30|Hrithik Roshan||
 |2|Uri Atack|Viki Kaushal|
 
 ***
