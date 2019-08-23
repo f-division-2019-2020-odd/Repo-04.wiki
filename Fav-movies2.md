@@ -11,11 +11,14 @@
 
 |Sno|Movie name|Actor|Image|
 |--|--|--|--|
-|1|Super 30|Hrithik Roshan||
+|1|Super 30|Hrithik Roshan|![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20190629_034200.jpg?raw=true)|
 |2|Uri Atack|Viki Kaushal|
+
+![Elon Musk](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20190629_034200.jpg?raw=true)
 
 ***
 
 # List of news channels in india
-1. Republic TV
+1. Republic TV|reporter|https://www.exchange4media.com/news-photo/1503314538_eoxC6J_![reporter](https://www.exchange4media.com/news-photo/1503314538_eoxC6J_70147.jpg)
+
 1. Times Now
