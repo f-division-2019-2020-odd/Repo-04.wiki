@@ -11,6 +11,15 @@
 	Portable machine.
 Highly functionable.
 Economically affordable
+
+|Objectives|eco-friendly|easy to use|portable|highly functional|affordable|score|
+|--|--|--|--|--|--|--|
+|eco friendly|***|1|0|1|1|3|
+|easy to use|0|***|0|0|1|1|
+|portable|0|1|***|1|0|2|
+|highly functional|0|1|1|***|1|3|
+|affordable|1|1|1|1|***|4|
+
 ## Constraints:
 	Size should not exceed than 3cube lbh.
 	100kg/hr of capacity.
