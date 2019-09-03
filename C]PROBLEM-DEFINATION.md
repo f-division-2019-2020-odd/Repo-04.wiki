@@ -1,3 +1,10 @@
+|Questions|Answers|
+|--|--|
+|1.How many  types of masala should be used?|Four|
+|2.what should be the minimum capacity of machine?|100kg/hr|
+|3.what should be the size of machine?|3 cube lbh|
+|4.what should be the minimum working hour?|3 hours|
+
 ## Objectives:
 	Eco-friendly.
 	Easy to use.
