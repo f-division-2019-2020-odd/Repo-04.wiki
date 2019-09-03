@@ -6,15 +6,15 @@
 |4.what should be the minimum working hour?|3 hours|
 
 ## Objectives:
-	Eco-friendly.
+* 	Eco-friendly.
 
-	Easy to use.
+* 	Easy to use.
 
-	Portable machine.
+* 	Portable machine.
 
-Highly functionable.
+* Highly functionable.
 
-Economically affordable
+* Economically affordable
 
 |Objectives|eco-friendly|easy to use|portable|highly functional|affordable|score|
 |--|--|--|--|--|--|--|
