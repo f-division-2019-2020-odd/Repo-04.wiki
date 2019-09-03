@@ -7,9 +7,13 @@
 
 ## Objectives:
 	Eco-friendly.
+
 	Easy to use.
+
 	Portable machine.
+
 Highly functionable.
+
 Economically affordable
 
 |Objectives|eco-friendly|easy to use|portable|highly functional|affordable|score|
@@ -29,14 +33,21 @@ PRIORITY LIST
 
 ## Constraints:
 	Size should not exceed than 3cube lbh.
+
 	100kg/hr of capacity.
+
 	Must sustain  at room temperature.
+
 	Should not be faired more than Rs.5000
+
 	Should work for 3 hours per day
 
 ## Functions
 	Collecting,mixing and storing.
+
 	Option to select the spices.
+
 	Despencing the snacks.
+
 ## Problem definition
 Design an automated snacks masala mixing machine which is eco-friendly,easy to use and portable machine.On the other hand it should be highly functional and economically affordable.The machine size should not exceed than 3 cube lbh provided with four masala options and capacity of 100k/hr.It should be faired at Rs.5000 eventually sustain the quality at room temperature and select,collect and mix the spices also dispence it.
