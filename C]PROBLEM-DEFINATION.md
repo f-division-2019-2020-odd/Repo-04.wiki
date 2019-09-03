@@ -34,7 +34,7 @@ PRIORITY LIST
 ## Constraints:
 	Size should not exceed than 3cube lbh.
 
-	100kg/hr of capacity.
+	100kg of capacity.
 
 	Must sustain  at room temperature.
 
