@@ -4,7 +4,7 @@
 |--|--|--|
 |1|639|Kiran shetty|
 |2|654|Bikashita mondal|
-|3|649|Aarya khat|
+|3|649|Aarya khot|
 |4|635|Kartik jagadeesh|
 
 # Need statement:
