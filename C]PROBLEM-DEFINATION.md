@@ -34,6 +34,9 @@ PRIORITY LIST
 ## Constraints:
 	Size should not exceed than 2 cube lbh.
 
+Should have minimum four masala options
+
+
 	100kg of capacity.
 
 	Must sustain  at room temperature.
