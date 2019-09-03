@@ -22,8 +22,7 @@ Economically affordable
 
 PRIORITY LIST
 1. affordable
-1. eco-friendly
-1. Highly functional
+1. eco-friendly,highly functional
 1. portable
 1. easy to use
 
