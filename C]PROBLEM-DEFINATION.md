@@ -53,4 +53,4 @@ Should have minimum four masala options
 	Despencing the snacks.
 
 ## Problem definition
-Design an automated snacks masala mixing machine which is eco-friendly,easy to use and portable machine.On the other hand it should be highly functional and economically affordable.The machine size should not exceed than 2 cube lbh provided with four masala options and capacity of 100kg.It should be faired at Rs.5000 eventually sustain the quality at room temperature and select,collect and mix the spices also dispence it.
+Design an automated snacks masala mixing machine which is eco-friendly,easy to use and portable machine.On the other hand it should be highly functional and economically affordable.The machine size should not exceed than 2 cube lbh provided with four masala options and capacity of 100kg.It should be faired at Rs.5000 eventually sustain the snacks at room temperature and select,collect and mix the spices also dispence it.
