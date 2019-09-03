@@ -20,6 +20,14 @@ Economically affordable
 |highly functional|0|1|1|***|1|3|
 |affordable|1|1|1|1|***|4|
 
+PRIORITY LIST
+1. affordable
+1. eco-friendly
+1. Highly functional
+1. portable
+1. easy to use
+
+
 ## Constraints:
 	Size should not exceed than 3cube lbh.
 	100kg/hr of capacity.
