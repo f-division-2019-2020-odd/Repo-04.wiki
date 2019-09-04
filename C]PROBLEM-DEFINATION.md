@@ -6,6 +6,10 @@
 |4.what should be the minimum working hour?|3 hours|
 |5.How much can it cost?|Rs 2000|
 |6.Is it working on battery or electric supply?|Electric supply|
+|7. Is it portable or compact?|Portable|
+|8. What is the maximum weight of the machine?|5 kg|
+|9. How many masala are available in it?|4|
+|10.How much times it work?|3 hrs per day|
 
 ## Objectives:
 * 	Eco-friendly.
