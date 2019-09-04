@@ -1,9 +1,11 @@
 |Questions|Answers|
 |--|--|
 |1.How many  types of masala should be used?|Four|
-|2.what should be the minimum capacity of machine?|100kg|
+|2.what should be the minimum capacity of machine?|3kg|
 |3.what should be the size of machine?|2 cube lbh|
 |4.what should be the minimum working hour?|3 hours|
+|5.How much can it cost?|Rs 2000|
+|6.Is it working on battery or electric supply?|Electric supply|
 
 ## Objectives:
 * 	Eco-friendly.
@@ -12,8 +14,6 @@
 
 * 	Portable machine.
 
-* Highly functionable.
-
 * Economically affordable
 
 |Objectives|eco-friendly|easy to use|portable|highly functional|affordable|score|
@@ -21,15 +21,16 @@
 |eco friendly|***|1|0|1|1|3|
 |easy to use|0|***|0|0|1|1|
 |portable|0|1|***|1|0|2|
-|highly functional|0|1|1|***|1|3|
 |affordable|1|1|1|1|***|4|
 
 PRIORITY LIST
 1. affordable
-1. eco-friendly,highly functional
+1. eco-friendly
 1. portable
 1. easy to use
 
+Problem definition based on objectives:
+"Design an automatic machine for customers which should be affordable,easily useable,portable machine."
 
 ## Constraints:
 	Size should not exceed than 2 cube lbh.
