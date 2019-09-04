@@ -29,7 +29,7 @@ PRIORITY LIST
 1. portable
 1. easy to use
 
-Problem definition based on objectives:
+# Problem definition based on objectives:
 "Design an automatic machine for customers which should be affordable,easily useable,portable machine."
 
 ## Constraints:
@@ -38,20 +38,23 @@ Problem definition based on objectives:
 Should have minimum four masala options
 
 
-	100kg of capacity.
+	3kg of capacity.
 
 	Must sustain  at room temperature.
 
-	Should not be faired more than Rs.5000
+	Should not be faired more than Rs.2000
 
 	Should work for 3 hours per day
 
+# Revised problem definition :
+"Design an automatic machine which should be affordable, esaily useable,portable machine."Cost the machine should not exceed Rs 2000/- and it must work for 3 hrs/day.its capacity should be 3 kg.
+
 ## Functions
-	Collecting,mixing and storing.
+	Machine should perform the steps -Collecting,mixing and storing.
 
-	Option to select the spices.
+	It should have an option to select the spices.
 
-	Despencing the snacks.
+	 It Despense the snacks.
 
 ## Problem definition
-Design an automated snacks masala mixing machine which is eco-friendly,easy to use and portable machine.On the other hand it should be highly functional and economically affordable.The machine size should not exceed than 2 cube lbh provided with four masala options and capacity of 100kg.It should be faired at Rs.5000 eventually sustain the snacks at room temperature and select,collect and mix the spices also dispence it.
+Design an automated snacks masala mixing machine which is eco-friendly,easy to use and portable machine.On the other hand it should be  economically affordable.The machine size should not exceed than 2 cube lbh provided with four masala options and capacity of 3kg.It should be faired at Rs.2000 eventually sustain the snacks at room temperature and select,collect and mix the spices also dispence it.
