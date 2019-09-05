@@ -102,3 +102,7 @@ https://youtu.be/cEApYaG7gi0
 this diy is reffered from youtube. In this video making of simple mixer is shown by using household things .
 components used here are plastic bottle,dc motor,blades scissors,nuts and bolts
 
+https://youtu.be/cEApYaG7gi0
+
+This DIY is referred from youtube video. In this video making of conveyor belt is shown, which plays vital role of transporting things around and dumping them in one place. This is done by a rolling elastic conveyor belt that rolls over 2 shafts attached to rotating motors(both in same direction). The body of this is made up of cardboard and belt is made up of cycle tube.It runs on simple DC motor.
+components used in this DIY project are: cardboard, pvc tube, cycle tube, dry cell, push on switch,BO gear, dc motor.
