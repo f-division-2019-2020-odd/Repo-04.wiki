@@ -37,5 +37,5 @@ which should be also realible , stable for many years , lesser cost, easy to use
 
 Our potential customers are household industries (Snacks manufacturer/s), Small hotels and restaurants, Hot chips shops, Bakeries.We concentrated for home industries as there is a need of reducing man power and increasing production rate by considering hygienic factor also. It would be one time investment for them. Hence, we under-went client survey and customer survey and obtained certain attributes which helped us to get a clear idea about the problem.
 
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj9z92j_LnkAhWDPI8KHX3ID9YQjRx6BAgBEAQ&url=http%3A%2F%2Fwww.saraudyog.net%2Ffood-processing-machinery.html&psig=AOvVaw3Ct20rls2yTBikXPcer5wJ&ust=1567782805128607)S
+![](https://2.imimg.com/data2/XD/KI/MY-388254/masala-mixing-250x250.jpg)
 
