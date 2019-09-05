@@ -15,15 +15,15 @@
 |13.In how many days the machine should be prepared?|Maximum 35 days|
 
 ## Objectives:
-* 	Compatible.
+ * 	Compatible.
 
-* 	Easy to use.
+ * 	Easy to use.
 
-* 	Durable.
+ * 	Durable.
 
-*       affordable.
+ *      affordable.
 
-*      Labour savings.
+ *     Labour savings.
 
 
 |Objectives|Compatible|easy to use|Durable|affordable|labour saving|score|
@@ -35,10 +35,10 @@
 |Labour saving|0|0|1|0|**|1|
 
 Priority list:
-1. Easy to use.
-1. Affordable.
-1.Compatible.
-1. Durable,labour saving.
+ 1. Easy to use.
+ 1. Affordable.
+ 1.Compatible.
+ 1. Durable,labour saving.
  
 # Problem definition based on objectives:
 "Design an user friendly portable machine with light weight material used with wireless battery.It performs the tasks of mixing masala in snacks with many features."
