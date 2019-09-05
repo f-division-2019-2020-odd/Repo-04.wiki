@@ -39,6 +39,10 @@ https://www.youtube.com/watch?v=fvpMdWk7qjM
 
 https://www.youtube.com/watch?v=jPkR34WxeM0
 
+https://www.youtube.com/watch?v=jPkR34WxeM0
+In this video, a very simple machine is designed to mix flour, but we can make use of the design concept of machine from this video to build a spice mixing machine. With some carpentry work in building model to some use of technical devices we can eventually attain to a finished prototype. Some components used in this model are: DC motors, push on switch, nuts and bolts, wooden planks, a metal stirrer, steel bowl and DC supply.
+
+
 Newer Technology machines
 
 ![](https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp)
