@@ -4,14 +4,15 @@
 |2.what are the features to be added?|it should be user friendly|
 |3.what should be the size of machine?|2 cube lbh|
 |4.what should be the minimum working hour?|3 hours|
-|5.How much can it cost?|Rs 2000|
+|5.How much can it cost?|Minium Rs 2000|
 |6.What should be the battery back up?|through wireless battery|
 |7. What type of message do you want?|"snacks are ready"|
-|8. What is the maximum weight of the machine?|5 kg|
+|8. What should be the dimensions of the machine?|2*2 ft maximum|
 |9. How many masala are available in it?|4|
 |10.How much times it work?|3 hrs per day|
 |11.What material should be used to prepare it?|Material of light weight|
 |12.What are processes your machine should carry?|Collecting snacks,mixing masala,dispensing it|
+|13.In how many days the machine should be prepared?|Maximum 35 days|
 
 ## Objectives:
 * 	Eco-friendly.
