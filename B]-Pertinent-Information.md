@@ -89,3 +89,16 @@ These are some existing solutions which are partially satisfactory. Modification
 
 ### 3. Have you gone to any DIY projects?
 
+yes we have gone through DIY projects
+
+https://youtu.be/nYUMyKRIO8Y
+
+This diy is referred from youtube. in this video making of simple blender is shown by using household things. In other words, best out of waste. In this video a plastic bottle is used to mix spices using a DC motor.
+
+components used here are: plastic bottle, DC motor, cardboard for blades, dry cell.
+
+https://youtu.be/cEApYaG7gi0
+
+this diy is reffered from youtube. In this video making of simple mixer is shown by using household things .
+components used here are plastic bottle,dc motor,blades scissors,nuts and bolts
+
