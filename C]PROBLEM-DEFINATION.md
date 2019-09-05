@@ -1,12 +1,12 @@
 |Questions|Answers|
 |--|--|
-|1.How many  types of masala should be used?|Four|
-|2.what should be the minimum capacity of machine?|3kg|
+|1.How many steps do you want your machine to perform?|minimum 3 steps|
+|2.what are the features to be added?|it should be user friendly|
 |3.what should be the size of machine?|2 cube lbh|
 |4.what should be the minimum working hour?|3 hours|
 |5.How much can it cost?|Rs 2000|
-|6.Is it working on battery or electric supply?|Electric supply|
-|7. Is it portable or compact?|Portable|
+|6.What should be the battery back up?|through wireless battery|
+|7. What type of message do you want?|"snacks are ready"|
 |8. What is the maximum weight of the machine?|5 kg|
 |9. How many masala are available in it?|4|
 |10.How much times it work?|3 hrs per day|
