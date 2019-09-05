@@ -21,9 +21,9 @@
 
  * 	Durable.
 
- *      affordable.
+ *      Affordable.
 
- *     Labour savings.
+ *      Labour saving.
 
 
 |Objectives|Compatible|easy to use|Durable|affordable|labour saving|score|
@@ -36,9 +36,9 @@
 
 Priority list:
  1. Easy to use.
- 1. Affordable.
- 1.Compatible.
- 1. Durable,labour saving.
+ 2. Affordable.
+ 3.Compatible.
+ 4. Durable,labour saving.
  
 # Problem definition based on objectives:
 "Design an user friendly portable machine with light weight material used with wireless battery.It performs the tasks of mixing masala in snacks with many features."
