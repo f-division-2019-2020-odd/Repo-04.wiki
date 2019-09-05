@@ -1,18 +1,18 @@
-|Questions|Answers|
-|--|--|
-|1.How many steps do you want your machine to perform?|minimum 3 steps|
-|2.What should be the dimensions of the machine?|2*2 ft minimum|
-|3.What should be the size of machine?|Compact and portable|
-|4.What should be the working hour?|3 hours minimum|
-|5.What is your budget gor your machine?|Rs 2500 minimum|
-|6.What should be the battery back up?|4 hours minimum|
-|7. What type of message do you want the machine to give?|"snacks are ready!"|
-|8. What are the features to be added?|it should be user friendly and safe|
-|9. How many types of masala are available in it?|minimum 3|
-|10.What should be the weight of the machine?|3kg|
-|11.What material should be used to prepare it?|Material of light weight|
-|12.What are processes your machine should carry?|Collecting snacks,mixing masala,dispensing snacks|
-|13.In how many days the machine should be prepared?|Maximum 35 days|
+|Questions|Answers|Objectives(O)\Constraints(C)\Functions(F)|
+|--|--|--|--|
+|1.|How many steps do you want your machine to perform?|minimum 3 steps|O|
+|2.|What should be the dimensions of the machine?|2*2 ft minimum|C|
+|3.|What should be the size of machine?|Compact and portable|O|
+|4.|What should be the working hour?|3 hours minimum|C|
+|5.|What is your budget gor your machine?|Rs 2500 minimum|C|
+|6.|What should be the battery back up?|4 hours minimum|C|
+|7.|What type of message do you want the machine to give?|"snacks are ready!"|F|
+|8.|What are the features to be added?|it should be user friendly and safe|O|
+|9.|How many types of masala should be available in it?|minimum 3|O|
+|10.|What should be the weight of the machine?|3kg|O|
+|11.|What material should be used to prepare it?|Material of light weight|O|
+|12.|What are processes your machine should carry?|Collecting snacks,mixing masala,dispensing snacks|F|
+|13.|In how many days the machine should be prepared?|Maximum 35 days|C|
 
 ## Objectives:
  * 	Compatible.
