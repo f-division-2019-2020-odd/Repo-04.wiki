@@ -134,6 +134,8 @@ there are batch mixer, raw material mixing machine, corn grit mixing machine, ku
 
 D.Coating pan
 
+![](https://i.ytimg.com/vi/F0taiI38NXA/hqdefault.jpg)
+
 Product Description
  there are finest quality assured array of Coating Pan. These pans are used for powder coating on the tablets and food items. These Coating items are manufactured with the use of finest quality machines and techniques. These machines are world class and very affordable in rates. We make use of high grade raw material and latest machines to develop the range at par with global standards.
 Features:
