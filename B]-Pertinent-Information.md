@@ -1,16 +1,33 @@
-# Automatic snacks masala mixer
-A]INTRODUCTION
+SNACK MASALA MIXING MACHINE
 
-IN TODAYS WORLD ,EVERY PROCESS ARE AUTOMISED AROUND US This Automatic popcorn processing line can use the corn seed to directly puff into popcorn snacks in shapes of mushroom, butterfly, ball, and flower. And then coat with different flavourings like salt, cream, and caramel, to make various tastes. Popcorn is a kind of non-fried, nutritious, healthy, crispy, and tasteful snack which is one of the most favourite leisure snacks for people. This popcorn processing line can do the whole process from seed feeding to the final popcorn automatically. It will raise the output capacity and lower down the labour cost.
+NECESSITY
 
-Established in 1996, Dayi is one of the leading and professional automatic popcorn processing line manufacturers in China. With the aid of advanced technology, our factory now brings you quality and precise products at the most competitive price.
+SNACKS is high in several important nutrients, such as vitamins, minerals and polyphenol antioxidants. Not only that, but it is also incredibly tasty and some of them have  world's best sources of fiber.and some are very healthy and consuming it in moderation may even help with weight loss.
+it contains 
+•	Vitamin B1 (Thiamin): 7% of the RDI.
+•	Vitamin B3 (Niacin): 12% of the RDI.
+•	Vitamin B6 (Pyridoxine): 8% of the RDI.
+•	Iron: 18% of the RDI.
+•	Magnesium: 36% of the RDI.
+•	Phosphorus: 36% of the RDI.
+•	Potassium: 9% of the RDI.
+•	Zinc: 21% of the RDI.
+•	Copper: 13% of the RDI.
+•	Manganese: 56% of the RDI.
+This is coming with a total of 387 calories, 13 grams of protein, 78 grams of carbs and 5 grams of fat.
 
-Production Flow: 
+SNACKS are specially high in Polyphenol Antioxidants
+Polyphenols are antioxidants that help protect our cells from damage by free radicals.
+A study done at the University of Scranton showed that snacks contains very large amounts of polyphenols.
+Polyphenol are linked to various health benefits. This includes better blood circulation, improved digestive health and a reduced risk of many diseases (6Trusted Source, 7).
+Several studies have also shown that polyphenols may reduce the risk of cancer, including prostate and breast cancer .
+snacks contains large amounts of polyphenol antioxidants. These are plant compounds that have been linked to many health benefits.
 
-Popcorn Machine → Conveyor → Rotary Sifter → Elevator → Flavouring Line → Conveyor → Rotary Sifter
- ## Construction of Flavor coating pan machine
-## Stainless steel 304 semi ellipsoidal size pan with a circular mouth for charging and discharging of fried food products pan mounted at an inclination of 45 degrees to the horizontal. Suitable TEFC motor with suitable worm reduction gear box and pulley arrangement for rotating coating pan. The motor and gear box is mounted inside sturdy mild steel frame and the pan mounted on the gearing housing fitted in the stand. All joints argon arc welded and all stainless steel parts polished to suitable finished required of food processing equipment mild steel parts automotive painted to smooth finish.
 
-## Description of Flavour Coating Pan Machine
-## Our range of flavour mixing machine is extensively used for apply seasoning to fried product in uniform manner. The unit comprises of ellipsoidal shaped pan fabricated using stainless steel sheet and mounted on the heavy duty reduction gear box shaft, which is driven by an electric motor. These flavour mixing machine are available in stainless steel 304 or 316 contacting parts. Exterior drum surfaces are available with satin finish or polished to near mirror finish to provide ease in cleaning of the unit.
-## This batch type flavour mixing machine is useful for potato chips, banana chips, fried or roasted nuts, bangle grams or pulses, pellet / kurkure (cheese puffs, cheese curls, cheese balls, cheesy puffs, maize puffs, corn curls, corn cheese) nik naks( extruded corn snack)
+
+EXISTING SOLUTIONS
+
+Existing solutions are many but those are mostly man dependent.they consist a large drum like semi sphere made of stainless steel which is to be rotated with the help of ac or dc motors for the mixing process of snacks and masala.for it`s support there must be specialy design stand which can be movebly and do vibration for support as snack mixing process. but the problem is that it needs man for putting snacks with required of masala into the drum.
+our aim is to make this process of mixing snacks and masala automatic only by this snacks masala mixing machine.
+which should be also realible , stable for many years , lesser cost, easy to use....etc
+
