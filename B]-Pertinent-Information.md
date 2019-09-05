@@ -37,6 +37,8 @@ https://www.youtube.com/watch?v=a5RyHoyzW8U
 
 https://www.youtube.com/watch?v=fvpMdWk7qjM
 
+https://www.youtube.com/watch?v=jPkR34WxeM0
+
 Newer Technology machines
 
 ![](https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp)
