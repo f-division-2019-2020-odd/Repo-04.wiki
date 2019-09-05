@@ -238,13 +238,4 @@ https://youtu.be/hacZfAwSLDc
 https://youtu.be/WTtT92Gr1CY
 https://youtu.be/DlG6LY84MUU
 https://youtu.be/VSJW71yo2oY
- Pages 4
-Find a Page…
-Home
-1. TEAM INFO
-2. Information Gathering
-3. PROBLEM DEFINITION
-Clone this wiki locally
-
-
 
