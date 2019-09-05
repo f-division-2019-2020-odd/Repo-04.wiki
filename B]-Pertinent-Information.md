@@ -170,6 +170,7 @@ Additional Information:
 •	Packaging Details: Wooden Crates
 
 Major Components:
+
 |Sr no.|	Mechanical components	|Electrical |components|	Others|
 |--|--|--|--|--|
 |1	|Small 6302L8 bearings	|Arduino board	|Potentiometer|	rectangular and cylindrical plastic boxes|
