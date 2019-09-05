@@ -152,6 +152,8 @@ Other Details:
 
 E.Roaster and Coating drum
 
+![](https://sc02.alicdn.com/kf/HTB1.Ggvuv1TBuNjy0Fjq6yjyXXa7/Ce-approve-peanut-roaster-peanuts-nuts-roast.jpg_300x300.jpg)
+
 Drum-type snack flavoring machine seasoning machine, flavor mixing machine, seasoning machine, Masala coating machine. Online Electrostatic Seasoning Flavoring Coating Tumbler Machine Drum-type snack flavoring machine seasoning machine.
  
 Features:
