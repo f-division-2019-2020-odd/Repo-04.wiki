@@ -109,7 +109,9 @@ components used in this DIY project are: cardboard, pvc tube, cycle tube, dry ce
 
 4.OTHER EQUIPMENTS USED
 
-A.Frying unit
+A.Flavouring  unit
+
+![](https://5.imimg.com/data5/GI/CP/MY-796314/flavor-slurry-mixing-machine-500x500.jpg)
 
  Flavouring unit consists of an oscillating drum with 60o opening at the top and sprinkler box with pores provided at the inside part of the drum. The oscillation is controlled through a motor at the speed of 60rpm for 30sec. All the three motors mentioned above are controlled through PLC & the heating coil is controlled through the microcontroller
 
