@@ -65,11 +65,7 @@ OLD SNACK MASALA MIXING MACHINE
 ### ![](https://2.imimg.com/data2/XD/KI/MY-388254/masala-mixing-250x250.jpg)
 
 ***
-## 1.2 Literature Review 
- 
-To formulate an optimum, efficient, and low cost device for making potato chips, various research papers and web based information were studied & analyzed. There is requirement for a high production chips making machine for home industries with normal cutting action [8]. A machine which is very compact in size, portable and efficient to make Potato chips at household level[9]. A machine that can be adjusted to slice Potatoes of varying thickness and production capacity above 150 kg/hr. To ease the problem of slicing for small and medium application outfits.  
+There are different machines that work as masala mixer
 
-##  1.3 Functional Analysis 
- 
-In conventional way, initially the potatoes are de-stoned and then peeled then peeled potatoes are then washed with cold water. A slicer then cuts the potatoes into thin slices and is again washed in cold water. The slices are then fried and flavored. The chips are then cooled and sorted. Accordingly the Black box & White box was drawn for clear understanding of the whole process. 
-
+1.MIXER
+![](https://whirlpool-cdn.thron.com/delivery/public/image/whirlpool/pi-88dc3896-2280-45b0-941b-0c9800727d5d/sckne7/std/1000x1000/859711565930.jpg?fill=zoom&fillcolor=rgba:255,255,255&scalemode=product)
