@@ -117,6 +117,7 @@ A.Flavouring  unit
 
 B.Extruder  Machine
  
+![](https://5.imimg.com/data5/OL/HM/MY-30943793/twin-screw-extruder-machine-500x500.jpg)
  
 Product Description
 there are  Kurkure Extruder manufacturers, Kurkure Extruder suppliers, Kurkure making Machine, Kurkure Extruder, Kurkure Machine, Snacks Extruder, Puff Machine.
