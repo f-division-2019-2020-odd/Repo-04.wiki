@@ -1,6 +1,6 @@
-SNACK MASALA MIXING MACHINE
+### SNACK MASALA MIXING MACHINE
 
-NECESSITY
+## NECESSITY
 
 SNACKS is high in several important nutrients, such as vitamins, minerals and polyphenol antioxidants. Not only that, but it is also incredibly tasty and some of them have  world's best sources of fiber.and some are very healthy and consuming it in moderation may even help with weight loss.
 it contains 
@@ -25,7 +25,7 @@ Polyphenol are linked to various health benefits. This includes better blood cir
 Several studies have also shown that polyphenols may reduce the risk of cancer, including prostate and breast cancer .
 snacks contains large amounts of polyphenol antioxidants. These are plant compounds that have been linked to many health benefits.
 
-1.WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED
+## 1.WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED
 
 Youtube videos
 
@@ -50,16 +50,26 @@ Newer Technology machines
 ![](https://sc01.alicdn.com/kf/HTB1o_omkbArBKNjSZFLq6A_dVXaQ/snacks-flavor-mixing-machine-flavor-mixing-machine.jpg_300x300.jpg_.webp)
 ![](https://sc02.alicdn.com/kf/HTB1qdjafrSYBuNjSspiq6xNzpXax/Snack-Food-Processing-Nonstick-Mixing-Machine-Rice.jpg_300x300.jpg_.webp)
 
-WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM ?
+## WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM ?
 
 Existing solutions are many but those are mostly man dependent.they consist a large drum like semi sphere made of stainless steel which is to be rotated with the help of ac or dc motors for the mixing process of snacks and masala.for it`s support there must be specialy design stand which can be movebly and do vibration for support as snack mixing process. but the problem is that it needs man for putting snacks with required of masala into the drum.
 our aim is to make this process of mixing snacks and masala automatic only by this snacks masala mixing machine.
 which should be also realible , stable for many years , lesser cost, easy to use....etc
 
-customer survey
+## customer survey
 
 Our potential customers are household industries (Snacks manufacturer/s), Small hotels and restaurants, Hot chips shops, Bakeries.We concentrated for home industries as there is a need of reducing man power and increasing production rate by considering hygienic factor also. It would be one time investment for them. Hence, we under-went client survey and customer survey and obtained certain attributes which helped us to get a clear idea about the problem.
 
 OLD SNACK MASALA MIXING MACHINE
 
 ### ![](https://2.imimg.com/data2/XD/KI/MY-388254/masala-mixing-250x250.jpg)
+
+***
+## 1.2 Literature Review 
+ 
+To formulate an optimum, efficient, and low cost device for making potato chips, various research papers and web based information were studied & analyzed. There is requirement for a high production chips making machine for home industries with normal cutting action [8]. A machine which is very compact in size, portable and efficient to make Potato chips at household level[9]. A machine that can be adjusted to slice Potatoes of varying thickness and production capacity above 150 kg/hr. To ease the problem of slicing for small and medium application outfits.  
+
+##  1.3 Functional Analysis 
+ 
+In conventional way, initially the potatoes are de-stoned and then peeled then peeled potatoes are then washed with cold water. A slicer then cuts the potatoes into thin slices and is again washed in cold water. The slices are then fried and flavored. The chips are then cooled and sorted. Accordingly the Black box & White box was drawn for clear understanding of the whole process. 
+
