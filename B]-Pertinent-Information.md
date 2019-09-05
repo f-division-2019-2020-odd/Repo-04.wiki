@@ -39,3 +39,4 @@ Our potential customers are household industries (Snacks manufacturer/s), Small 
 
 ### ![](https://2.imimg.com/data2/XD/KI/MY-388254/masala-mixing-250x250.jpg)
 OLD SNACK MASALA MIXING MACHINE
+https://www.youtube.com/watch?v=bLuYtzUGP40
