@@ -67,7 +67,8 @@ OLD SNACK MASALA MIXING MACHINE
 ***
 There are different machines that work as masala mixer
 
-1.MIXER
+### 1.MIXER
+
 ![](https://whirlpool-cdn.thron.com/delivery/public/image/whirlpool/pi-88dc3896-2280-45b0-941b-0c9800727d5d/sckne7/std/1000x1000/859711565930.jpg?fill=zoom&fillcolor=rgba:255,255,255&scalemode=product)
 ![](https://media1.giphy.com/media/26xBKmPkJLYvGV9yE/giphy.gif)
 
@@ -77,7 +78,7 @@ A mixer grinder is an electrical appliance that is very user-friendly. There are
 A mixer grinder is the easiest to operate device invented in this modern world of the kitchen. With a lot of features, many varieties of food can be made easily. The varieties of features present in this device make it very easy to make food in a very simple manner.Chopping, hacking and whipping as saved a lot of time and energy of people around the world. With the help of its many useful features, many delicious nutritious and healthy foods can be prepared. Humankind has indeed made their lives much easier by inventing this wondrous device.
 The reason behind not using this finished market product is, there is no such requirement of highly combat device like mixer. As we are just adding spice to existing snack and mixing it together. If we use mixer, it just messes up everything and the final product may not be satisfying
 
-2.BLENDER
+### ### 2.BLENDER
 
 ![](https://static.mydeal.lk/deals/4720/deal-id-4720.jpg)
 ![](https://media1.tenor.com/images/93771c6fe2a3cde6f0d2341a95c8aa56/tenor.gif?itemid=11664134)
