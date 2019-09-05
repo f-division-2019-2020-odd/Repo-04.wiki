@@ -169,4 +169,81 @@ Additional Information:
 •	Delivery Time: 30 Days
 •	Packaging Details: Wooden Crates
 
+Major Components:
+|Sr no.|	Mechanical components	|Electrical |components|	Others|
+|--|--|--|--|--|
+|1	|Small 6302L8 bearings	|Arduino board	|Potentiometer|	rectangular and cylindrical plastic boxes|
+|2	|Bolts and nuts	|Bread board	|Push ON switches	|epoxy adhesive glue gun|
+|3	|Wheels	|9V 12V Batteries	|range of rpm |Dc motors	|Cardboard|
+|4	|Thin metal sheet	|Servo motors	|Sensors(IR,etc..)	|Rubber belt|
+|5	|Rods|DC socket	|Wires	|Bottle cups|
+
+5. Major components and sub components
+
+1. RPM DC MOTOR:
+
+![](https://image.made-in-china.com/202f0j00dFvaJTKnlVgG/High-Torque-1rpm-to-1000rpm-10kgf-Cm-Torque-12V-DC-Electric-Motor.jpg)
+DC motor plays a vital role. Motors cause the rotational motion required in our mixing, turning wheels, motion of conveyor belts,etc. DC motors generally convert electrical energy into mechanical energy and a rotating shaft acts as prime mover of the components attached to it. Principle involved is, when current carrying conductor is placed in a magnetic field it experiences a mechanical force(rotatory motion in this case).
+
+
+
+2. SMALL BEARINGS:
+
+![](https://is.alicdn.com/img/pb/121/330/604/604330121_266.jpg)
+Bearings help in connecting blades of mixer to DC motor in our machine . It generally helps in reducing friction making rotation easy.
+
+||
+
+3. PUSH ON SWITCHES:
+
+![](https://sc02.alicdn.com/kf/HTB1I6C6MVXXXXb0aXXXq6xXFXXXf/KAN1-23-6-pin-push-switch.jpg_350x350.jpg)
+Push buttons allow us to control the current supply to DC motor. simple principle involved in it is ,it makes the circuit connected when pressed and breaks when released.
+
+
+
+4. SENSORS
+
+![](https://core-electronics.com.au/media/catalog/product/cache/1/image/fe1bcd18654db18f328c2faaaf3c690a/k/i/kit0011.jpg)
+An electronic device that senses any physical variation in it's environment like heat, temperature, pressure sound,touch,etc., and converts it into an electrical signal sent to electronic processors for data analysis. IR sensor, Ultrasonic sensor, LDR are a few to name.
+
+
+
+5. CONVEYOR BELT
+
+![](https://cdn.shortpixel.ai/client/q_lossy,ret_img,w_800/https://www.conbelt.com/wp-content/uploads/2019/05/Basic-components-of-a-conveyor-belt-800x400.jpg)
+A conveyor belt system consists of conveyor belt of durable,flexible material that passes around two pulleys or equal or different sizes, to transfer materials from a place to another(within small range). conveyer belt is an endless loop that runs continuously by motors attached to the pulleys.
+
+
+
+6. THIN METAL SHEET:
+
+![](https://www.arnoldmagnetics.com/wp-content/uploads/2017/10/sheet-magnet.png)
+The use of metal sheet is to build different key parts which has certain role like, mixing blades connected with DC motor which rotates with certain speed for the sake of mixing spices and snacks together.
+
+||
+
+7. DC GEAR MOTORS
+
+![](https://www.islproducts.com/wp-content/uploads/Fig-3-1-300x282.png)
+A "gear motor" may be an AC or DC motor coupled with a gearbox or transmission. A gear motor adds mechanical gears to alter the speed/torque of the motor for an application. This motor can be used in conveyor belt for transportation of spices.
+
+||
+
+Some other reference links to interesting videos:
+
+https://youtu.be/Z2zK6UAEOGk
+https://youtu.be/uqXUjiie394
+https://youtu.be/hacZfAwSLDc
+https://youtu.be/WTtT92Gr1CY
+https://youtu.be/DlG6LY84MUU
+https://youtu.be/VSJW71yo2oY
+ Pages 4
+Find a Page…
+Home
+1. TEAM INFO
+2. Information Gathering
+3. PROBLEM DEFINITION
+Clone this wiki locally
+
+
 
