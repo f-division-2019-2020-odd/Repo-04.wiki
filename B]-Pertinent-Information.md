@@ -25,11 +25,19 @@ Polyphenol are linked to various health benefits. This includes better blood cir
 Several studies have also shown that polyphenols may reduce the risk of cancer, including prostate and breast cancer .
 snacks contains large amounts of polyphenol antioxidants. These are plant compounds that have been linked to many health benefits.
 
-TECHNOLOGY
+1.WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED
+
+Youtube videos
 
 https://www.alibaba.com/product-detail/Factory-supply-gas-heated-candy-mixing_60681871117.html?spm=a2700.7724857.normalList.1.44f576a0l1HcYJ&s=p
 
-https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp
+https://www.youtube.com/watch?v=bLuYtzUGP40
+
+https://www.youtube.com/watch?v=a5RyHoyzW8U
+
+https://www.youtube.com/watch?v=fvpMdWk7qjM
+
+Newer Technology machines
 
 ![](https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp)
 ![](https://sc01.alicdn.com/kf/HTB1o_omkbArBKNjSZFLq6A_dVXaQ/snacks-flavor-mixing-machine-flavor-mixing-machine.jpg_300x300.jpg_.webp)
