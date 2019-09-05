@@ -2,9 +2,9 @@
 |--|--|
 |1.How many steps do you want your machine to perform?|minimum 3 steps|
 |2.what are the features to be added?|it should be user friendly|
-|3.what should be the size of machine?|2 cube lbh|
+|3.what should be the size of machine?|Compact and portable|
 |4.what should be the minimum working hour?|3 hours|
-|5.How much can it cost?|Minium Rs 2000|
+|5.How much can it cost?|Minium Rs 2500|
 |6.What should be the battery back up?|through wireless battery|
 |7. What type of message do you want?|"snacks are ready"|
 |8. What should be the dimensions of the machine?|2*2 ft maximum|
@@ -15,32 +15,36 @@
 |13.In how many days the machine should be prepared?|Maximum 35 days|
 
 ## Objectives:
-* 	Eco-friendly.
+* 	Compatible.
 
 * 	Easy to use.
 
-* 	Portable machine.
+* 	Durable.
 
-* Economically affordable
+*       affordable.
 
-|Objectives|eco-friendly|easy to use|portable|highly functional|affordable|score|
+*      Labour savings.
+
+
+|Objectives|Compatible|easy to use|Durable|affordable|labour saving|score|
 |--|--|--|--|--|--|--|
-|eco friendly|***|1|0|1|1|3|
-|easy to use|0|***|0|0|1|1|
-|portable|0|1|***|1|0|2|
-|affordable|1|1|1|1|***|4|
+|Compatible|**|1|1|0|0|2|
+|Easy to use|1|**|1|1|1|4|
+|Durable|0|0|**|1|0|1|
+|Affordable|1|1|1|**|0|3|
+|Labour saving|0|0|1|0|**|1|
 
-PRIORITY LIST
-1. affordable
-1. eco-friendly
-1. portable
-1. easy to use
-
+Priority list:
+1. Easy to use.
+1. Affordable.
+1.Compatible.
+1. Durable,labour saving.
+ 
 # Problem definition based on objectives:
-"Design an automatic machine for customers which should be affordable,easily useable,portable machine."
+"Design an user friendly portable machine with light weight material used with wireless battery.It performs the tasks of mixing masala in snacks with many features."
 
 ## Constraints:
-	Size should not exceed than 2 cube lbh.
+	Dimensions should not exceed than 2*2 ft.
 
 Should have minimum four masala options
 
@@ -49,12 +53,12 @@ Should have minimum four masala options
 
 	Must sustain  at room temperature.
 
-	Should not be faired more than Rs.2000
+	Should not be faired more than Rs.2500.
 
-	Should work for 3 hours per day
+	Should work for 3 hours per day.
 
 # Revised problem definition :
-"Design an automatic machine which should be affordable, esaily useable,portable machine."Cost the machine should not exceed Rs 2000/- and it must work for 3 hrs/day.its capacity should be 3 kg.
+"Design an automatic snacks mixing machine in 30 days. It has dimensions as 2*2 ft . It has a work load of 3 hrs and cost should not be exceed Rs 2500/-.
 
 ## Functions
 	Machine should perform the steps -Collecting,mixing and storing.
@@ -63,5 +67,8 @@ Should have minimum four masala options
 
 	 It Despense the snacks.
 
+# Problem definition based on functions:
+Design a snack masala mixing machine carry the steps such as collecting snacks,adding masalas and dispencing it. It gives the meesage after snack is ready,to the customer.
+
 ## Problem definition
-Design an automated snacks masala mixing machine which is eco-friendly,easy to use and portable machine.On the other hand it should be  economically affordable.The machine size should not exceed than 2 cube lbh provided with four masala options and capacity of 3kg.It should be faired at Rs.2000 eventually sustain the snacks at room temperature and select,collect and mix the spices also dispence it.
+Design an automated snacks masala mixing machine which is easy to use and portable machine.On the other hand it should be  economically affordable.The machine dimensions should not exceed than 2*2 ft provided with four masala.It should be faired at Rs.2500 eventually sustain the snacks at room temperature and select,collect and mix the spices also dispence it.
