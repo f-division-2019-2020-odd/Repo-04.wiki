@@ -112,3 +112,54 @@ components used in this DIY project are: cardboard, pvc tube, cycle tube, dry ce
 A.Frying unit
 
  Flavouring unit consists of an oscillating drum with 60o opening at the top and sprinkler box with pores provided at the inside part of the drum. The oscillation is controlled through a motor at the speed of 60rpm for 30sec. All the three motors mentioned above are controlled through PLC & the heating coil is controlled through the microcontroller
+
+B.Extruder  Machine
+ 
+ 
+Product Description
+there are  Kurkure Extruder manufacturers, Kurkure Extruder suppliers, Kurkure making Machine, Kurkure Extruder, Kurkure Machine, Snacks Extruder, Puff Machine.
+Marel Engineering offers Kurkure making machine eqipmed with Gravity food hopper with shutter for easy flow of raw materials, speed control of feed screw via VFD Drive.Construction : Painted mild steel, Channel frame, mild steel painted belt guard, stainless steel hopper, stainless steel guard at product discharge.
+
+Production Capacity : 70 kg to 100 kg/hr
+Motor Feed Screw: 5 Hp with VFD
+Main Motor: 20 HP
+
+C.Batch mixtures
+
+Product Description
+there are batch mixer, raw material mixing machine, corn grit mixing machine, kurkure raw material mixer machine, Potato chips masala coating machine, Fryums snacks masala flavoring machine, Coating pan machine, Kurlure masala coating machine, Kurkure seasoning machine, corn puffs flavoring machine, are a very renowned voice of the industry for providing a huge range of Automatic Flavor Masala Mixing Machine to our clients. These are made by using optimum quality material and advance technology. Our machines are easily procurable at best industry rates.
+
+D.Coating pan
+
+Product Description
+ there are finest quality assured array of Coating Pan. These pans are used for powder coating on the tablets and food items. These Coating items are manufactured with the use of finest quality machines and techniques. These machines are world class and very affordable in rates. We make use of high grade raw material and latest machines to develop the range at par with global standards.
+Features:
+•	Easy to operate
+•	Lower power consumption
+
+Other Details:
+•	The pan is fully made of food grade stainless steel
+•	This machine especially made for powder coating on tablets, confectionery items etc
+•	The pan rotates in circular direction at a selected speed so that coating is donato its perfection
+•	Pan is made out of food stainless steel quality to avoid any kind of chemical reaction
+•	Specially designed control panel ensures easy operation to the machine
+•	Very easy cleaning process
+
+E.Roaster and Coating drum
+
+Drum-type snack flavoring machine seasoning machine, flavor mixing machine, seasoning machine, Masala coating machine. Online Electrostatic Seasoning Flavoring Coating Tumbler Machine Drum-type snack flavoring machine seasoning machine.
+ 
+Features:
+•	The main structure is made by mild steel.
+•	All contact parts are made of stainless steel.
+•	Capacity of 100 to 500 kg. of finished product per hour.
+•	A.C drive for controlling feeding and rotation.
+Additional Information:
+•	Item Code: SEW-3000-FCP
+•	Pay Mode Terms: L/C (Letter of Credit),T/T (Bank Transfer)
+•	Port of Dispatch: New Delhi Port
+•	Production Capacity: 15 Sets Per Month
+•	Delivery Time: 30 Days
+•	Packaging Details: Wooden Crates
+
+
