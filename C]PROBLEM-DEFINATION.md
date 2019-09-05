@@ -10,6 +10,8 @@
 |8. What is the maximum weight of the machine?|5 kg|
 |9. How many masala are available in it?|4|
 |10.How much times it work?|3 hrs per day|
+|11.What material should be used to prepare it?|Material of light weight|
+|12.What are processes your machine should carry?|Collecting snacks,mixing masala,dispensing it|
 
 ## Objectives:
 * 	Eco-friendly.
