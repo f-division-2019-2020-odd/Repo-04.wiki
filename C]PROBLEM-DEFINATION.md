@@ -1,4 +1,4 @@
-|Questions|Answers|Objectives(O)\Constraints(C)\Functions(F)|
+|SR.NO.|Questions|Answers|Objectives(O)\Constraints(C)\Functions(F)|
 |--|--|--|--|
 |1.|How many steps do you want your machine to perform?|minimum 3 steps|O|
 |2.|What should be the dimensions of the machine?|2*2 ft minimum|C|
