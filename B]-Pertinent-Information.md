@@ -79,5 +79,4 @@ The reason behind not using this finished market product is, there is no such re
 
 2.BLENDER
 
-https://media1.tenor.com/images/93771c6fe2a3cde6f0d2341a95c8aa56/tenor.gif?itemid=11664134
-https://media1.tenor.com/images/93771c6fe2a3cde6f0d2341a95c8aa56/tenor.gif?itemid=11664134
+![](https://media1.tenor.com/images/93771c6fe2a3cde6f0d2341a95c8aa56/tenor.gif?itemid=11664134)
