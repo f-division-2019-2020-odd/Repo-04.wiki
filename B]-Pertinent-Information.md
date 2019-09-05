@@ -69,3 +69,4 @@ There are different machines that work as masala mixer
 
 1.MIXER
 ![](https://whirlpool-cdn.thron.com/delivery/public/image/whirlpool/pi-88dc3896-2280-45b0-941b-0c9800727d5d/sckne7/std/1000x1000/859711565930.jpg?fill=zoom&fillcolor=rgba:255,255,255&scalemode=product)
+![](https://media1.giphy.com/media/26xBKmPkJLYvGV9yE/giphy.gif)
