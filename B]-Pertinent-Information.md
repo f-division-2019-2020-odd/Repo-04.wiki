@@ -81,3 +81,9 @@ The reason behind not using this finished market product is, there is no such re
 
 ![](https://static.mydeal.lk/deals/4720/deal-id-4720.jpg)
 ![](https://media1.tenor.com/images/93771c6fe2a3cde6f0d2341a95c8aa56/tenor.gif?itemid=11664134)
+
+A blender (sometimes called a liquidiser in British English) is a kitchen and laboratory appliance used to mix, purée, or emulsify food and other substances. A stationary blender consists of a blender jar with a rotating metal blade at the bottom, powered by an electric motor in the base. Some powerful models can also crush ice. The newer immersion blender configuration has a motor on top connected by a shaft to a rotating blade at the bottom, which can be used with any container.
+This machine is quite similar to mixer. Generally used to blend fruits and vegetables which gives juice/liquid as its final product. We cant use this product because we don't need juice/liquid as our finish product.
+These are some existing solutions which are partially satisfactory. Modification to those may help in building a legit device which would satisfy the need statement given.
+
+
