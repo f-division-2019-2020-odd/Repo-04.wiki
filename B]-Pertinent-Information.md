@@ -25,7 +25,7 @@ Polyphenol are linked to various health benefits. This includes better blood cir
 Several studies have also shown that polyphenols may reduce the risk of cancer, including prostate and breast cancer .
 snacks contains large amounts of polyphenol antioxidants. These are plant compounds that have been linked to many health benefits.
 
-## 1.WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED
+#### # 1.WHAT KIND OF INFORMATION SOURCES ARE TO BE SEARCHED
 
 Youtube videos
 
@@ -50,7 +50,7 @@ Newer Technology machines
 ![](https://sc01.alicdn.com/kf/HTB1o_omkbArBKNjSZFLq6A_dVXaQ/snacks-flavor-mixing-machine-flavor-mixing-machine.jpg_300x300.jpg_.webp)
 ![](https://sc02.alicdn.com/kf/HTB1qdjafrSYBuNjSspiq6xNzpXax/Snack-Food-Processing-Nonstick-Mixing-Machine-Rice.jpg_300x300.jpg_.webp)
 
-##2. WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM ?
+### ##2. WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM ?
 
 Existing solutions are many but those are mostly man dependent.they consist a large drum like semi sphere made of stainless steel which is to be rotated with the help of ac or dc motors for the mixing process of snacks and masala.for it`s support there must be specialy design stand which can be movebly and do vibration for support as snack mixing process. but the problem is that it needs man for putting snacks with required of masala into the drum.
 our aim is to make this process of mixing snacks and masala automatic only by this snacks masala mixing machine.
@@ -65,7 +65,7 @@ OLD SNACK MASALA MIXING MACHINE
 ### ![](https://2.imimg.com/data2/XD/KI/MY-388254/masala-mixing-250x250.jpg)
 
 ***
-## There are different machines that work as masala mixer
+## ## There are different machines that work as masala mixer
 
 ### 1.MIXER
 
