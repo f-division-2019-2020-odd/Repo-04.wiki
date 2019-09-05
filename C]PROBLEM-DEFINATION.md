@@ -1,17 +1,17 @@
 |Questions|Answers|
 |--|--|
 |1.How many steps do you want your machine to perform?|minimum 3 steps|
-|2.what are the features to be added?|it should be user friendly|
-|3.what should be the size of machine?|Compact and portable|
-|4.what should be the minimum working hour?|3 hours|
-|5.How much can it cost?|Minium Rs 2500|
-|6.What should be the battery back up?|through wireless battery|
-|7. What type of message do you want?|"snacks are ready"|
-|8. What should be the dimensions of the machine?|2*2 ft maximum|
-|9. How many masala are available in it?|4|
-|10.How much times it work?|3 hrs per day|
+|2.What should be the dimensions of the machine?|2*2 ft minimum|
+|3.What should be the size of machine?|Compact and portable|
+|4.What should be the working hour?|3 hours minimum|
+|5.What is your budget gor your machine?|Rs 2500 minimum|
+|6.What should be the battery back up?|4 hours minimum|
+|7. What type of message do you want the machine to give?|"snacks are ready!"|
+|8. What are the features to be added?|it should be user friendly and safe|
+|9. How many types of masala are available in it?|minimum 3|
+|10.What should be the weight of the machine?|3kg|
 |11.What material should be used to prepare it?|Material of light weight|
-|12.What are processes your machine should carry?|Collecting snacks,mixing masala,dispensing it|
+|12.What are processes your machine should carry?|Collecting snacks,mixing masala,dispensing snacks|
 |13.In how many days the machine should be prepared?|Maximum 35 days|
 
 ## Objectives:
