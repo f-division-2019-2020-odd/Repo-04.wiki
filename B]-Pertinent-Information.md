@@ -32,6 +32,8 @@ https://www.alibaba.com/product-detail/Factory-supply-gas-heated-candy-mixing_60
 https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp
 
 ![](https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp)
+![](https://sc01.alicdn.com/kf/HTB1o_omkbArBKNjSZFLq6A_dVXaQ/snacks-flavor-mixing-machine-flavor-mixing-machine.jpg_300x300.jpg_.webp)
+![](https://sc02.alicdn.com/kf/HTB1qdjafrSYBuNjSspiq6xNzpXax/Snack-Food-Processing-Nonstick-Mixing-Machine-Rice.jpg_300x300.jpg_.webp)
 
 EXISTING SOLUTIONS 
 
