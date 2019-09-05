@@ -4,6 +4,7 @@ NECESSITY
 
 SNACKS is high in several important nutrients, such as vitamins, minerals and polyphenol antioxidants. Not only that, but it is also incredibly tasty and some of them have  world's best sources of fiber.and some are very healthy and consuming it in moderation may even help with weight loss.
 it contains 
+
 •	Vitamin B1 (Thiamin): 7% of the RDI.
 •	Vitamin B3 (Niacin): 12% of the RDI.
 •	Vitamin B6 (Pyridoxine): 8% of the RDI.
@@ -14,6 +15,7 @@ it contains
 •	Zinc: 21% of the RDI.
 •	Copper: 13% of the RDI.
 •	Manganese: 56% of the RDI.
+
 This is coming with a total of 387 calories, 13 grams of protein, 78 grams of carbs and 5 grams of fat.
 
 SNACKS are specially high in Polyphenol Antioxidants
