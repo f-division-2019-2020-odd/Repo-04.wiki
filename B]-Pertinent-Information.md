@@ -50,13 +50,13 @@ Newer Technology machines
 ![](https://sc01.alicdn.com/kf/HTB1o_omkbArBKNjSZFLq6A_dVXaQ/snacks-flavor-mixing-machine-flavor-mixing-machine.jpg_300x300.jpg_.webp)
 ![](https://sc02.alicdn.com/kf/HTB1qdjafrSYBuNjSspiq6xNzpXax/Snack-Food-Processing-Nonstick-Mixing-Machine-Rice.jpg_300x300.jpg_.webp)
 
-EXISTING SOLUTIONS 
+WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM ?
 
 Existing solutions are many but those are mostly man dependent.they consist a large drum like semi sphere made of stainless steel which is to be rotated with the help of ac or dc motors for the mixing process of snacks and masala.for it`s support there must be specialy design stand which can be movebly and do vibration for support as snack mixing process. but the problem is that it needs man for putting snacks with required of masala into the drum.
 our aim is to make this process of mixing snacks and masala automatic only by this snacks masala mixing machine.
 which should be also realible , stable for many years , lesser cost, easy to use....etc
 
-1.CUSTOMER SURVEY
+customer survey
 
 Our potential customers are household industries (Snacks manufacturer/s), Small hotels and restaurants, Hot chips shops, Bakeries.We concentrated for home industries as there is a need of reducing man power and increasing production rate by considering hygienic factor also. It would be one time investment for them. Hence, we under-went client survey and customer survey and obtained certain attributes which helped us to get a clear idea about the problem.
 
