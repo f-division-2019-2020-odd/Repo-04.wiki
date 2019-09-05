@@ -31,6 +31,8 @@ https://www.alibaba.com/product-detail/Factory-supply-gas-heated-candy-mixing_60
 
 https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp
 
+![](https://sc02.alicdn.com/kf/HTB1_OrbJ29TBuNjy1zbq6xpepXa6/Stainless-Steel-Energy-Efficient-Fully-Automatic-Mixing.jpg_300x300.jpg_.webp)
+
 EXISTING SOLUTIONS 
 
 Existing solutions are many but those are mostly man dependent.they consist a large drum like semi sphere made of stainless steel which is to be rotated with the help of ac or dc motors for the mixing process of snacks and masala.for it`s support there must be specialy design stand which can be movebly and do vibration for support as snack mixing process. but the problem is that it needs man for putting snacks with required of masala into the drum.
