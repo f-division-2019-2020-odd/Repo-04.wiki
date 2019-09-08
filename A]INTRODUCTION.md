@@ -13,8 +13,6 @@
 ### ##  
 
  1.1 Customer Survey 
- 
-Our potential customers are household industries (Snacks manufacturer/s), Small hotels and restaurants, Hot chips shops, Bakeries.We concentrated for home industries as there is a need of reducing man power and increasing production rate by considering hygienic factor also. It would be one time investment for them. Hence, we under-went client survey and customer survey and obtained certain attributes which helped us to get a clear idea about the problem.  
  The present method of producing popcorns in small scale industries involves manual as well as separate machines for all the different tasks and hence more manpower and time is required. Now a days, as popcorn is more consumed by people and at the same time, they expect the products to be more hygienic and healthy. Thus, reducing human intervention would be one way to attain hygienic and healthy products at lower cost. Our product satisfies this need as it is an integrated solution where the complete process is attained automatically by just switching it ON.
  
  1.2 Literature Review 
