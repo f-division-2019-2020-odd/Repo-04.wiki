@@ -2,7 +2,7 @@
 |--|--|--|--|
 |1.|How many steps do you want your machine to perform?|minimum 3 steps|O|
 |2.|What should be the dimensions of the machine?|2*2 ft minimum|C|
-|3.|What should be the size of machine?|Compact and portable|O|
+|3.|What should be the structure and working of machine?|Compact and portable|O|
 |4.|What should be the working hour?|3 hours minimum|C|
 |5.|What is your budget gor your machine?|Rs 3000 maximum|C|
 |6.|What should be the battery back up?|4 hours minimum|C|
