@@ -19,7 +19,7 @@
 
  * 	Easy to use.
 
- * 	Durable.
+ * 	hygienic
 
  *      Affordable.
 
@@ -34,7 +34,7 @@
 |--|--|--|--|--|--|--|
 |Compatible|**|1|1|0|0|2|
 |Easy to use|1|**|1|1|1|4|
-|Durable|0|0|**|1|0|1|
+|hygienic|0|0|**|1|0|1|
 |Affordable|1|1|1|**|0|3|
 |Labour saving|0|0|1|0|**|1|
 
@@ -42,7 +42,7 @@
  1. Easy to use.
  2. Affordable.
  3.Compatible.
- 4. Durable,labour saving.
+ 4. hygienic,labour saving.
  
 #### VERSION 1.1 (Problem definition based on objectives):
 ## "## Design an user friendly portable machine with light weight material used with wireless battery.It performs the tasks of mixing masala in snacks with many features.Eventually should contain atlest three masalas and weigh upto 3kg. "
