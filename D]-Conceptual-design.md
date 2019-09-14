@@ -21,5 +21,5 @@ Function Tree:
 |Functiion|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
 |Mixing|![Curved blade turbine](C:\Users\BIKASHITA\Pictures\2019-09\IMG_20190910_105159.jpg]!|![](https://www.abilityfab.com/wp-content/uploads/2015/11/Double-Cone-Blender2.jpg)[cone blender] karthik j|
-|storing|!|![](https://images-na.ssl-images-amazon.com/images/I/81BIdFa5VlL._SX466_.jpg)
-
+|storing of snacks and masala|!|![](https://images-na.ssl-images-amazon.com/images/I/81BIdFa5VlL._SX466_.jpg)
+|dispense of spices| |![]![](https://www.camlab.co.uk/images/thumbs/0009551.jpeg)
