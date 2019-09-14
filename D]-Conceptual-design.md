@@ -7,7 +7,6 @@
 # Black box model
 ![Black box model](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/Untitled.JPG)
 
-
 ## FUNCTIONS:
 * Selection of masalas type. 
 * Collection,Mixing,Storing.
@@ -18,41 +17,11 @@
 Function Tree:
 ![function tree](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/GITHUB.jpeg)
 
- INTERACTION BETWEEN SYSTEM AND USER
->## SWITCHING ON THE SYSTEM
-
-
-|USER ACTION|SYSTEM ACTION|
-|-----------|-------------|
-|Connect the plug to the socket||	
-|Switch on the system|	Machine starts|
-||Gives signal to add the mixing components|
-
-## >MIXING
-
-|USER ACTION|SYSTEM ACTION|
-|-----------|-------------|
-|User adds the unmixed snack|Sensing the maximum weight|
-|User sets the ratio of spices|Analysis the input|
-||Mixes the spices as the command given|
-||Separates the unmixed spices|
-
->## OUT-TAKE PROCESS
-
-|USER ACTION|SYSTEM ACTION|
-|-----------|-------------|
-||Gives signal after mixing|
-||Mixed snacks comes out|
-|Collects the snacks||	
-|Shuts down the machine|Machine gets off|
-|Cleans the machine||
-
 # MORPHOLOGICAL CHART:
 |Functiion|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
-|Mixing|![Curved blade turbine](http://febchem.in/images/resource/Curved-Blade-Turbine.jpg)|![](https://www.abilityfab.com/wp-content/uploads/2015/11/Double-Cone-Blender2.jpg)[cone blender] karthik j|
-|storing of snacks and masala|![](https://images-na.ssl-images-amazon.com/images/I/81BIdFa5VlL._SX466_.jpg)|![Glass jar](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPFq6OnTtjY6o8oO-qLcHVaC_1txjiQb8SveGZoN-4zw4ZWEST)
-|dispense of spices| |![]![](https://www.camlab.co.uk/images/thumbs/0009551.jpeg)|![dispenser](https://i.ebayimg.com/images/g/WbQAAOSwKqNcrIPG/s-l300.jpg)
-|Display message| | ![]![](https://5.imimg.com/data5/VM/VM/MY-1819667/led-scrolling-display-500x500.jpg)| |![isd1820](https://rarecomponents.com/store/image/cache/data/0-2054-500x500.jpg)|led01.jpg&imgrefurl=https%3A%2F%2Fwww.superbrightleds.com%2Fmoreinfo%2Fthrough-hole%2Frgb-fast-color-changing|![LED BLINK](https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg)|
-|Selecting options|![Touch screen](https://electronicsforu.com/wp-contents/uploads/2017/01/main-photo72.jpg)|buttons![](https://i.pinimg.com/originals/32/b6/03/32b6034f035cef2a509f21924d7b64a8.jpg)
-|rotating| |![](https://4.imimg.com/data4/GY/XN/MY-2083319/belt-drive-pulley-500x500.jpg) BELT DRIVE
+|Mixing|![Curved blade turbine](http://febchem.in/images/resource/Curved-Blade-Turbine.jpg)|![](https://www.abilityfab.com/wp-content/uploads/2015/11/Double-Cone-Blender2.jpg)[cone blender] karthik j|![Mixing pan](https://5.imimg.com/data5/OV/OE/MY-4477428/potato-chips-masala-mixing-seasoning-machine-500x500.jpg)|![Ribbon blender](https://i.ytimg.com/vi/tpt5VerLSsg/hqdefault.jpg)|
+|Dispence of spices|![Glass jar](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPFq6OnTtjY6o8oO-qLcHVaC_1txjiQb8SveGZoN-4zw4ZWEST)|![Wide container](https://www.dhresource.com/0x0s/f2-albu-g6-M01-7E-15-rBVaR1vcWIuAOpFAAAJmXpSh7i8707.jpg/popcorn-container-silicone-bucket-creative.jpg)|![Tall container](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0lfWaqVYxPFrrlDas5hOK6Sc8AuWfEch4fLgISwVCqOzzXfsh)|
+|Storing of spices abd snacks before|![Masala containrs](https://images-na.ssl-images-amazon.com/images/I/712kc-N78uL._SL1500_.jpg)|![Mini containers](https://i5.walmartimages.com/asr/136cda41-9c70-41d0-b98e-f3c8f250c343_1.02bd657d09ef4da11c8f08bd402e3f88.jpeg?odnHeight=450&odnWidth=450&odnBg=FFFFFF)| |![]![](https://www.camlab.co.uk/images/thumbs/0009551.jpeg)||![dispenser](https://i.ebayimg.com/images/g/WbQAAOSwKqNcrIPG/s-l300.jpg)
+|Display message|![Sound message](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnJKTQA34wwCEdeqsLrl7tZuUS4lKEDuoKBjkCwHICh63Zyf1F)|![Led blink](https://www.solidrop.net/photo-1/new-led-three-color-signal-indicator-lamp-24v-3-color-in-1-layer-smart-warning-light-for-cnc-machine-alarm-fold-rod-optional.jpg)| | ![]![](https://5.imimg.com/data5/VM/VM/MY-1819667/led-scrolling-display-500x500.jpg)| |![isd1820](https://rarecomponents.com/store/image/cache/data/0-2054-500x500.jpg)|led01.jpg&imgrefurl=https%3A%2F%2Fwww.superbrightleds.com%2Fmoreinfo%2Fthrough-hole%2Frgb-fast-color-changing|![LED BLINK](https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg)|
+|Selecting options|![Touch screen](https://electronicsforu.com/wp-contents/uploads/2017/01/main-photo72.jpg)|buttons![](https://i.pinimg.com/originals/32/b6/03/32b6034f035cef2a509f21924d7b64a8.jpg)|![IR remote](https://cdn.sparkfun.com//assets/parts/1/3/1/4/0/14865-Infrared_Remote_Control-01.jpg)|![Colour barcode selections](https://www.barcode.graphics/wp-content/uploads/2016/05/Revised-UPC-Non-Scannable-Color-Combinations.jpg)|![Colour code barcode]https://www.barcode.graphics/wp-content/uploads/2016/05/Revised-UPC-Non-Scannable-Color-Combinations.jpg|
