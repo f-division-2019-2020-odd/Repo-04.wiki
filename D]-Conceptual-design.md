@@ -18,8 +18,8 @@
 Function Tree:
 ![function tree](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/GITHUB.jpeg)
 
-INTERACTION BETWEEN SYSTEM AND USER
->SWITCHING ON THE SYSTEM
+ INTERACTION BETWEEN SYSTEM AND USER
+>## SWITCHING ON THE SYSTEM
 
 
 |USER ACTION|SYSTEM ACTION|
@@ -28,7 +28,7 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Switch on the system|	Machine starts|
 ||Gives signal to add the mixing components|
 
->MIXING
+## >MIXING
 
 |USER ACTION|SYSTEM ACTION|
 |-----------|-------------|
@@ -36,7 +36,8 @@ INTERACTION BETWEEN SYSTEM AND USER
 |User sets the ratio of spices|Analysis the input|
 ||Mixes the spices as the command given|
 ||Separates the unmixed spices|
->OUT-TAKE PROCESS
+
+>## OUT-TAKE PROCESS
 
 |USER ACTION|SYSTEM ACTION|
 |-----------|-------------|
