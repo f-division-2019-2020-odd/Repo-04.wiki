@@ -7,6 +7,17 @@
 # Black box model
 ![Black box model](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/Untitled.JPG)
 
+
+## FUNCTIONS:
+* Selection of masalas type. 
+* Collection,Mixing,Storing.
+* Despencing the snacks.
+* Message after product is ready.
+
+
+Function Tree:
+![function tree](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/GITHUB.jpeg)
+
 INTERACTION BETWEEN SYSTEM AND USER
 >SWITCHING ON THE SYSTEM
 
@@ -34,15 +45,6 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Collects the snacks||	
 |Shuts down the machine|Machine gets off|
 |Cleans the machine||
-## FUNCTIONS:
-* Selection of masalas type. 
-* Collection,Mixing,Storing.
-* Despencing the snacks.
-* Message after product is ready.
-
-
-Function Tree:
-![function tree](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/GITHUB.jpeg)
 
 # MORPHOLOGICAL CHART:
 |Functiion|Mean 1|Mean 2|Mean 3|Mean 4|
