@@ -16,12 +16,15 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Connect the plug to the socket||	
 |Switch on the system|	Machine starts|
 ||Gives signal to add the mixing components|
+
 >MIXING
-USER ACTION	SYSTEM ACTION
-User adds the unmixed snack	Sensing the maximum weight
-User sets the ratio of spices	Analysis the input
-Mixes the spices as the command given
-Separates the unmixed spices
+
+|USER ACTION|SYSTEM ACTION|
+|-----------|-------------|
+|User adds the unmixed snack|Sensing the maximum weight|
+|User sets the ratio of spices|Analysis the input|
+||Mixes the spices as the command given|
+||Separates the unmixed spices|
 >OUT-TAKE PROCESS
 USER ACTION	SYSTEM ACTION
 Gives signal after mixing
