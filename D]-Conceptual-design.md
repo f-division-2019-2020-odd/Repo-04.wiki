@@ -1,4 +1,4 @@
-# PROBLEM DEFINITION:
+![FUNCTION TREE](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/GITHUB.jpeg)# PROBLEM DEFINITION:
 # Design an automated snacks masala mixing machine which is easy to use and portable machine.It performs the task of mixing masala in prepared snacks.The machine should be compatible having dimensions such as 2*2(ft) having work load of 3 hours efficiently.it should cost at Rs.3000 maximum and get prepared in 3 months maximum.The machine should function with tasks as collection of snacks,adding variety of masalas and finally dispencing it.The additional features includes a message after a snack is ready,to the customer.
 
 # List of inputs and outputs
@@ -15,6 +15,6 @@
 
 
 Function Tree:
-
+![function tree](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/GITHUB.jpeg)
 
 
