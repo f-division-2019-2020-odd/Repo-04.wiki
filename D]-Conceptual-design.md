@@ -17,4 +17,9 @@
 Function Tree:
 ![function tree](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/GITHUB.jpeg)
 
+# MORPHOLOGICAL CHART:
+|Functiion|Mean 1|Mean 2|Mean 3|Mean 4|
+|--|--|--|--|--|
+|Mixing|![Curved blade turbine](C:\Users\BIKASHITA\Pictures\2019-09\IMG_20190910_105159.jpg)
+
 
