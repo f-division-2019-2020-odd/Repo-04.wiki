@@ -23,4 +23,5 @@ Function Tree:
 |Mixing|![Curved blade turbine](http://febchem.in/images/resource/Curved-Blade-Turbine.jpg)|![](https://www.abilityfab.com/wp-content/uploads/2015/11/Double-Cone-Blender2.jpg)[cone blender] karthik j|
 |storing of snacks and masala|![](https://images-na.ssl-images-amazon.com/images/I/81BIdFa5VlL._SX466_.jpg)|![Glass jar](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPFq6OnTtjY6o8oO-qLcHVaC_1txjiQb8SveGZoN-4zw4ZWEST)
 |dispense of spices| |![]![](https://www.camlab.co.uk/images/thumbs/0009551.jpeg)|![dispenser](https://i.ebayimg.com/images/g/WbQAAOSwKqNcrIPG/s-l300.jpg)
-|Dispensing message| | | |![isd1820](https://rarecomponents.com/store/image/cache/data/0-2054-500x500.jpg)
+|Dispensing message| | | |![isd1820](https://rarecomponents.com/store/image/cache/data/0-2054-500x500.jpg)|
+|Selecting options|![Touch screen](https://electronicsforu.com/wp-contents/uploads/2017/01/main-photo72.jpg)
