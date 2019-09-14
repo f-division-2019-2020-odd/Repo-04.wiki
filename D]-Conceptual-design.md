@@ -9,11 +9,12 @@
 
 INTERACTION BETWEEN SYSTEM AND USER
 >SWITCHING ON THE SYSTEM
+
 |--|--|
 |USER ACTION|SYSTEM ACTION|
-|Connect the plug to the socket|	
+|Connect the plug to the socket||	
 |Switch on the system|	Machine starts|
-|Gives signal to add the mixing components|
+||Gives signal to add the mixing components|
 >MIXING
 USER ACTION	SYSTEM ACTION
 User adds the unmixed snack	Sensing the maximum weight
