@@ -3,6 +3,13 @@
 
 # List of inputs and outputs
 
+|INPUTS|OUTPUTS|
+|--|--|
+|Battery supply(Energy)|Sound of machine|
+|Masalas,Snacks(Material)|Snacks with masala mixed|
+|Choose the type of masala(Data)|Final message of product preparation|
+
+
 
 # Black box model
 ![Black box model](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/Untitled.JPG)
