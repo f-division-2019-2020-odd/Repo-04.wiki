@@ -55,3 +55,4 @@ Function Tree:
 |dispense of spices| |![]![](https://www.camlab.co.uk/images/thumbs/0009551.jpeg)|![dispenser](https://i.ebayimg.com/images/g/WbQAAOSwKqNcrIPG/s-l300.jpg)
 |Display message| | ![]![](https://5.imimg.com/data5/VM/VM/MY-1819667/led-scrolling-display-500x500.jpg)| |![isd1820](https://rarecomponents.com/store/image/cache/data/0-2054-500x500.jpg)|led01.jpg&imgrefurl=https%3A%2F%2Fwww.superbrightleds.com%2Fmoreinfo%2Fthrough-hole%2Frgb-fast-color-changing|![LED BLINK](https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg)|
 |Selecting options|![Touch screen](https://electronicsforu.com/wp-contents/uploads/2017/01/main-photo72.jpg)|buttons![](https://i.pinimg.com/originals/32/b6/03/32b6034f035cef2a509f21924d7b64a8.jpg)
+|rotating| |![](https://4.imimg.com/data4/GY/XN/MY-2083319/belt-drive-pulley-500x500.jpg)
