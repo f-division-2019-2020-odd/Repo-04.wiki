@@ -26,12 +26,14 @@ INTERACTION BETWEEN SYSTEM AND USER
 ||Mixes the spices as the command given|
 ||Separates the unmixed spices|
 >OUT-TAKE PROCESS
-USER ACTION	SYSTEM ACTION
-Gives signal after mixing
-Mixed snacks comes out
-Collects the snacks	
-Shuts down the machine	Machine gets off
-Cleans the machine
+
+|USER ACTION|SYSTEM ACTION|
+|-----------|-------------|
+||Gives signal after mixing|
+||Mixed snacks comes out|
+|Collects the snacks||	
+|Shuts down the machine|Machine gets off|
+|Cleans the machine||
 ## FUNCTIONS:
 * Selection of masalas type. 
 * Collection,Mixing,Storing.
