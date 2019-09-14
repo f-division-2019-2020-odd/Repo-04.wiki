@@ -32,3 +32,17 @@ Function Tree:
 |Storing of spices abd snacks before|![Masala containrs](https://images-na.ssl-images-amazon.com/images/I/712kc-N78uL._SL1500_.jpg)|![Mini containers](https://i5.walmartimages.com/asr/136cda41-9c70-41d0-b98e-f3c8f250c343_1.02bd657d09ef4da11c8f08bd402e3f88.jpeg?odnHeight=450&odnWidth=450&odnBg=FFFFFF)| |![]![](https://www.camlab.co.uk/images/thumbs/0009551.jpeg)|![Multi-masala storing containers](https://ealpha.com/30645-thickbox_default/9-jar-red-spice-container.jpeg)|![dispenser](https://i.ebayimg.com/images/g/WbQAAOSwKqNcrIPG/s-l300.jpg)
 |Display message|![Sound message](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnJKTQA34wwCEdeqsLrl7tZuUS4lKEDuoKBjkCwHICh63Zyf1F)|![Led blink](https://www.solidrop.net/photo-1/new-led-three-color-signal-indicator-lamp-24v-3-color-in-1-layer-smart-warning-light-for-cnc-machine-alarm-fold-rod-optional.jpg)| | ![]![](https://5.imimg.com/data5/VM/VM/MY-1819667/led-scrolling-display-500x500.jpg)| |![isd1820](https://rarecomponents.com/store/image/cache/data/0-2054-500x500.jpg)|led01.jpg&imgrefurl=https%3A%2F%2Fwww.superbrightleds.com%2Fmoreinfo%2Fthrough-hole%2Frgb-fast-color-changing|![LED BLINK](https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg)|
 |Selecting options|![Touch screen](https://electronicsforu.com/wp-contents/uploads/2017/01/main-photo72.jpg)|buttons![](https://i.pinimg.com/originals/32/b6/03/32b6034f035cef2a509f21924d7b64a8.jpg)|![IR remote](https://cdn.sparkfun.com//assets/parts/1/3/1/4/0/14865-Infrared_Remote_Control-01.jpg)|![Colour barcode selections](https://www.barcode.graphics/wp-content/uploads/2016/05/Revised-UPC-Non-Scannable-Color-Combinations.jpg)|![Colour code barcode]https://www.barcode.graphics/wp-content/uploads/2016/05/Revised-UPC-Non-Scannable-Color-Combinations.jpg|
+
+
+
+### CONCEPTUAL DESIGNS:
+
+
+
+DESIGN 1:
+
+
+* Remote control.
+* Led's.
+* Masala containers.
+* Coating pan.
