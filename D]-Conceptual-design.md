@@ -9,7 +9,8 @@
 
 INTERACTION BETWEEN SYSTEM AND USER
 >SWITCHING ON THE SYSTEM
-|USER ACTION|	SYSTEM ACTION|
+|--|--|
+|USER ACTION|SYSTEM ACTION|
 |Connect the plug to the socket|	
 |Switch on the system|	Machine starts|
 |Gives signal to add the mixing components|
