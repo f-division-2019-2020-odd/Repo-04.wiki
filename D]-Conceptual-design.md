@@ -7,3 +7,14 @@
 # Black box model
 ![Black box model](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/Untitled.JPG)
 
+## FUNCTIONS:
+* Selection of masalas type. 
+* Collection,Mixing,Storing.
+* Despencing the snacks.
+* Message after product is ready.
+
+
+Function Tree:
+
+
+
