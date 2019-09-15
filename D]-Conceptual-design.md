@@ -93,7 +93,7 @@ Design3:
 * Remote control.
 * Led's.
 * Masala containers.
-* Coating paN
+* Coating pan
 
 DESIGN 4
 
@@ -101,5 +101,5 @@ DESIGN 4
 
 * Cone blender.
 * storage in a bowl
-* dispencing through sprayer
+* dispensing through sprayer
 * Buttons
