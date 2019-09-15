@@ -74,8 +74,11 @@ INTERACTION BETWEEN SYSTEM AND USER
 
 DESIGN 1:
 
+DESIGN2:![DESIGN2](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20190914_175523.jpg)
+
 
 * Remote control.
 * Led's.
 * Masala containers.
 * Coating pan.
+
