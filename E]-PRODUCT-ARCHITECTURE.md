@@ -32,3 +32,14 @@
 |Total score||||||
 
 The best idea selected is  
+
+# JUSTIFICATION:
+
+# Design idea 1
+|Objectives|Score given|Justification|
+|--|--|--|
+|Compatible|||
+|Easy to use|||
+|Hygienic|||
+|Affordable|||
+|Labour saving|||
