@@ -74,7 +74,7 @@
 *It gives a message after the product is ready.
 
 # VERSION 1.3(Problem definition based on functions):
-# Design a snack masala mixing machine which carry the steps such as collecting snacks,adding masalas and storing well as  dispencing it. It gives the message after snack is ready,to the customer.
+# Design a snack masala mixing machine which carry the steps such as collecting snacks,adding masalas and storing well as  dispensing it. It gives the message after snack is ready,to the customer.
 
 # > PROBLEM DEFINATION> 
-# Design an automated snacks masala mixing machine which is easy to use and portable machine.It performs the task of mixing masala in prepared snacks.The machine should be compatible having dimensions such as 2*2(ft) having work load of 3 hours efficiently.it should cost at Rs.3000 maximum and get prepared in 3 months maximum.The machine should function with tasks as collection of snacks,adding variety of masalas and finally dispencing it.The additional features includes amessage after a snack is ready,to the customer.
+# Design an automated snacks masala mixing machine which is easy to use and portable machine.It performs the task of mixing masala in prepared snacks.The machine should be compatible having dimensions such as 2*2(ft) having work load of 3 hours efficiently.it should cost at Rs.3000 maximum and get prepared in 3 months maximum.The machine should function with tasks as collection of snacks,adding variety of masalas and finally dispensing it.The additional features includes a message after a snack is ready,to the customer.
