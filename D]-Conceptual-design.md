@@ -17,7 +17,7 @@
 ## FUNCTIONS:
 * Selection of masalas type. 
 * Collection,Mixing,Storing.
-* Despencing the snacks.
+* Despensing the snacks.
 * Message after product is ready.
 
 INTERACTION BETWEEN SYSTEM AND USER
