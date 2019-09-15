@@ -18,3 +18,12 @@
 |3|Hygienic||
 |4|Affordable||
 |5|Labour saving||
+
+# PUGH Chart:
+|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|--|--|--|--|--|--|
+|Compatible||||||
+|Easy to use||||||
+|Hygienic||||||
+|Affordable||||||
+|Labour saving||||||
