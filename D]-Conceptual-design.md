@@ -76,12 +76,9 @@ DESIGN 1:
 
 DESIGN2:![DESIGN2](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20190914_175523.jpg)
 
-
+Design3:
+![d3](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-04/master/IMG_3198.jpg)
 * Remote control.
 * Led's.
 * Masala containers.
-* Coating pan.
-
-Design3:
-![d3](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-04/master/IMG_3198.jpg)
-
+* Coating pa
