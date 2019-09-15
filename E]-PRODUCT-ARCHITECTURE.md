@@ -27,3 +27,8 @@
 |Hygienic||||||
 |Affordable||||||
 |Labour saving||||||
+|+ score||||||
+|- score||||||
+|Total score||||||
+
+The best idea selected is  
