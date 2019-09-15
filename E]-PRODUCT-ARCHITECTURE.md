@@ -43,3 +43,32 @@ The best idea selected is
 |Hygienic|||
 |Affordable|||
 |Labour saving|||
+
+# Design idea 2
+|Objectives|Score given|Justification|
+|--|--|--|
+|Compatible|||
+|Easy to use|||
+|Hygienic|||
+|Affordable|||
+|Labour saving|||
+
+# Design idea 3
+|Objectives|Score given|Justification|
+|--|--|--|
+|Compatible|||
+|Easy to use|||
+|Hygienic|||
+|Affordable|||
+|Labour saving|||
+
+# Design idea 4
+|Objectives|Score given|Justification|
+|--|--|--|
+|Compatible|||
+|Easy to use|||
+|Hygienic|||
+|Affordable|||
+|Labour saving|||
+
+# Functional tree
