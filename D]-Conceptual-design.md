@@ -76,7 +76,7 @@ DESIGN 1:
 
 * Ribbon blender.
 * Vas container.
-* 
+* Switch.
 * Blinking of light.
 
 DESIGN2:
