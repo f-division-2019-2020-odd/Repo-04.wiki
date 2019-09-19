@@ -12,7 +12,7 @@
 
 
 # Black box model
-![Black box model](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/Untitled.JPG)
+![Black box](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/black%20box.jpeg)
 
 ## FUNCTIONS:
 * Selection of masala type. 
