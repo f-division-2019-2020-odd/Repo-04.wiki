@@ -73,9 +73,11 @@ INTERACTION BETWEEN SYSTEM AND USER
 
 DESIGN 1:
 
-![D1](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_3188.JPEG)
 
-* Ribbon blender.
+
+![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-09-20%20at%2010.28.59%20AM.jpeg?raw=true)
+
+
 * Vas container.
 * Switch.
 * Blinking of light.
