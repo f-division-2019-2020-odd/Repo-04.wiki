@@ -13,11 +13,11 @@
 # ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 |SL no|Objectives|Weightage|
 |--|--|--|
-|1|Compatible||
-|2|Easy to use||
-|3|Hygienic||
-|4|Affordable||
-|5|Labour saving||
+|1|Compatible|4|
+|2|Easy to use|9|
+|3|Hygienic|7|
+|4|Affordable|6|
+|5|Labour saving|5|
 
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
