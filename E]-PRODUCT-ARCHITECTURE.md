@@ -1,37 +1,37 @@
-# OBJECTIVES:
+##  OBJECTIVES:
 
-* 	Compatible.
+ # *      Compatible.	
 
- * 	Easy to use.
+#  *     Easy to use.	
 
- * 	hygienic
+#  *     Hygynic. 	
 
- *      Affordable.
+#  *     Affordable
 
- *      Labour saving.
+#  *     Labour Saving.
 
 # ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 |SL no|Objectives|Weightage|
 |--|--|--|
-|1|Compatible|4|
+|1|Compatible|6|
 |2|Easy to use|9|
-|3|Hygienic|7|
-|4|Affordable|6|
-|5|Labour saving|5|
+|3|Hygienic|8|
+|4|Affordable|5|
+|5|Labour saving|7|
 
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|--|
-|Compatible|4|0|-4|4|4|
-|Easy to use|9|-9|9|9|0|
-|Hygienic|7|0|0|-7|-7|
-|Affordable|6|-6|6|6|6|
+|Compatible|4|0|-4|0|4|
+|Easy to use|9|-9|9|0|0|
+|Hygienic|7|0|0|0|-7|
+|Affordable|6|-6|6|0|6|
 |Labour saving|5|5|0|5|5|
-|+ score||5|15|24|15|
-|- score||-15|-4|-7|-7|
+|+ score||5|15|0|15|
+|- score||-15|-4|0|-7|
 |Total score||-10|11|17|8|
 
-The best idea selected is  
+### The best idea selected is  ## DESIGN 3
 
 # JUSTIFICATION:
 
@@ -56,11 +56,11 @@ The best idea selected is
 # Design idea 3
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|||
-|Easy to use|||
-|Hygienic|||
-|Affordable|||
-|Labour saving|||
+|Compatible|0|This machine is having two containers for masalas as well as popcorn which is compatible with the mixing or the coating pan.|
+|Easy to use|0|Initially manual buttons are used for interactions and then mechanically the further interactions are carried out.|
+|Hygienic|0| The machine will be  hygynic as there is no contact of human hands in the snacks masala mixing process,provided the containers are maintained clean.|
+|Affordable|0|This machine invovles the DC motors and timers as accuators for squencing.|
+|Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
 
 # Design idea 4
 |Objectives|Score given|Justification|
