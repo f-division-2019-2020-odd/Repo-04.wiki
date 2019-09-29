@@ -26,10 +26,10 @@
 |Easy to use|9|-9|9|0|0|
 |Hygienic|7|0|0|0|-7|
 |Affordable|6|-6|6|0|6|
-|Labour saving|5|5|0|5|5|
+|Labour saving|5|5|0|0|5|
 |+ score||5|15|0|15|
 |- score||-15|-4|0|-7|
-|Total score||-10|11|17|8|
+|Total score||-10|11|0|8|
 
 ### The best idea selected is  ## DESIGN 3
 
