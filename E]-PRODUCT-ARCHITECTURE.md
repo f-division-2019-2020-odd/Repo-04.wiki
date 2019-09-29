@@ -47,11 +47,11 @@
 # Design idea 2
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|||
-|Easy to use|||
-|Hygienic|||
-|Affordable|||
-|Labour saving|||
+|Compatible|-4||
+|Easy to use|9|Its complete structure makes it more easy to use|
+|Hygienic|0|The machine will hygienic because it contains separate containers|
+|Affordable|6||
+|Labour saving|0||
 
 # Design idea 3
 |Objectives|Score given|Justification|
