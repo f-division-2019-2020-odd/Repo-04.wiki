@@ -23,12 +23,12 @@
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|--|
 |Compatible|6|-|+|*|+|
-|Easy to use|9|-|+|*|0|
+|Easy to use|9|-|+|*|+|
 |Hygienic|8|+|--|*|-|
 |Affordable|5|-|++|*|+|
 |Labour saving|4|+|-|*|-|
-|+ score||12|25|*|15|
-|- score||-20|-20|*|-7|
+|+ score||12|25|*|20|
+|- score||-20|-20|*|-12|
 |Total score||-8|5|*|8|
 
 ### The best idea selected is  ## DESIGN 3
