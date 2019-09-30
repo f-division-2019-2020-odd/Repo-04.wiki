@@ -56,7 +56,8 @@ INTERACTION BETWEEN SYSTEM AND USER
 ![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/123.png?raw=true)
 
 ## GLASS BOX
-![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/2%20-%20Paint%2015-09-2019%2002_11_16%20(2).png?raw=true)
+
+![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/karthik3%20(1).png?raw=true)
 
 # MORPHOLOGICAL CHART:
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
