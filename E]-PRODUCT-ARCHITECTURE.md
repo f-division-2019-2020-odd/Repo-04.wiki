@@ -65,10 +65,10 @@
 # Design idea 4
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|||
-|Easy to use|||
-|Hygienic|||
-|Affordable|||
-|Labour saving|||
+|Compatible|+6||
+|Easy to use|+9||
+|Hygienic|-8||
+|Affordable|5||
+|Labour saving|-4||
 
 # Functional tree
