@@ -48,7 +48,7 @@ DESIGN 1:
 
 ![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-09-20%20at%2010.28.59%20AM.jpeg?raw=true)
 
-
+* ribbon blender
 * Vas container.
 * wireless connection
 * Blinking of light.
