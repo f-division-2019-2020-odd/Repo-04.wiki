@@ -6,6 +6,10 @@
   *     Affordable
   *     Labour Saving.
 
+CLUSTERING OF SUB FUNCTIONS
+
+![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/2subf.png?raw=true)
+
 INTERACTION BETWEEN SYSTEM AND USER
 
 >SWITCHING ON THE SYSTEM
