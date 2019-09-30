@@ -2,7 +2,7 @@
 
   *     Compatible.	
   *     Easy to use.	
-  *     Hygynic. 	
+  *     Hygienic. 	
   *     Affordable
   *     Labour Saving.
 
