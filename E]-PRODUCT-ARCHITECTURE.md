@@ -17,7 +17,7 @@
 |2|Easy to use|9|
 |3|Hygienic|8|
 |4|Affordable|5|
-|5|Labour saving|7|
+|5|Labour saving|4|
 
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
