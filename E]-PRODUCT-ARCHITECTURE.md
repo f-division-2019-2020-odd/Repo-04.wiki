@@ -22,11 +22,11 @@
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|--|
-|Compatible|6|-|-|*|+|
+|Compatible|6|-|+|*|+|
 |Easy to use|9|-|+|*|0|
-|Hygienic|8|+|0|*|-|
+|Hygienic|8|+|--|*|-|
 |Affordable|5|-|++|*|+|
-|Labour saving|4|+|0|*|-|
+|Labour saving|4|+|-|*|-|
 |+ score||12|15|*|15|
 |- score||-20|-4|*|-7|
 |Total score||-8|11|0*|8|
