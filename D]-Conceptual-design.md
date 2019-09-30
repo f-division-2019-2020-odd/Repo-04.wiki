@@ -50,7 +50,7 @@ DESIGN 1:
 
 
 * Vas container.
-* Switch.
+* wireless connection
 * Blinking of light.
 
 DESIGN2:
@@ -65,7 +65,7 @@ DESIGN2:
 Design3:
 ![d3](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-04/master/IMG_3198.jpg)
 * Remote control.
-* Led's.
+* buttons
 * Masala containers.
 * Coating pan
 
@@ -76,4 +76,4 @@ DESIGN 4
 * Cone blender.
 * storage in a bowl
 * dispensing through sprayer
-* Buttons
+* LEDs
