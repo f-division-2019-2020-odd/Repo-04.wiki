@@ -86,9 +86,9 @@ INTERACTION BETWEEN SYSTEM AND USER
 # Design idea 3
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|0|This machine is having two containers for masalas as well as popcorn which is compatible with the mixing or the coating pan.|
-|Easy to use|0|Initially manual buttons are used for interactions and then mechanically the further interactions are carried out.|
-|Hygienic|0| The machine will be  hygienic as there is no contact of human hands in the snacks masala mixing process,provided the containers are maintained clean.|
+|Compatible|+6|This machine is having two containers for masalas as well as popcorn which is compatible with the mixing or the coating pan.|
+|Easy to use|+9|Initially manual buttons are used for interactions and then mechanically the further interactions are carried out.|
+|Hygienic|-8| The machine will be  hygienic as there is no contact of human hands in the snacks masala mixing process,provided the containers are maintained clean.|
 |Affordable|0|This machine involves the DC motors and timers as actuators for squencing.|
 |Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
 
