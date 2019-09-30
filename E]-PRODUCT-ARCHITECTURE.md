@@ -86,19 +86,19 @@ INTERACTION BETWEEN SYSTEM AND USER
 # Design idea 3
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|+6|This machine is having two containers for masalas as well as popcorn which is compatible with the mixing or the coating pan.|
-|Easy to use|+9|Initially manual buttons are used for interactions and then mechanically the further interactions are carried out.|
-|Hygienic|-8| The machine will be  hygienic as there is no contact of human hands in the snacks masala mixing process,provided the containers are maintained clean.|
-|Affordable|0|This machine involves the DC motors and timers as actuators for squencing.|
-|Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
+|Compatible|+6|it has separate chambers for dispencing of snacks and masalas it is compatible withwhich both work together without problems.|
+|Easy to use|+9|it has switches to work which is easy to handle and easily satisfy the user.|
+|Hygienic|-8|the user hands is used which may reduce the hygienity of snacks .|
+|Affordable|0|it can be afforded since the materials used are of low rate (dc motors,switches..etc..,).|
+|Labour saving|0|the user cannot depend on machine for entire process of mixing ,it requires some person to serve and dispence.|
 
 # Design idea 4
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|+6|it has separate chambers for dispencing of snacks and masalas it is compatible withwhich both work together without problems|
-|Easy to use|+9|it has switches to work which is easy to handle and easily satisfy the user|
-|Hygienic|-8|the user hands is used which may reduce the hygienity of snacks|
-|Affordable|5|it can be afforded since the materials used are of low rate (dc motors,switches..etc..,)|
-|Labour saving|-4|the user cannot depend on machine for entire process of mixing ,it requires some person to serve and dispence|
+|Compatible|0|This machine is having two containers for masalas as well as popcorn which is compatible with the mixing or the coating pan.|
+|Easy to use|0|initially manual buttons are used for interactions and then mechanically the further interactions are carried out. |
+|Hygienic|0|The machine will be hygienic as there is no contact of human hands in the snacks masala mixing process,provided the containers are maintained clean.|
+|Affordable|0|This machine involves the DC motors and timers as actuators for squencing.|
+|Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
 
 
