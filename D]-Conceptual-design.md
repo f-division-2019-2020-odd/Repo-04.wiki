@@ -84,7 +84,7 @@ DESIGN 1:
 
 DESIGN2:
 
-![DESIGN2](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20190914_175523.jpg)
+# ![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20190925_171520%20(1).jpg?raw=true)
 
 * curved turbine.
 * glass jar.
