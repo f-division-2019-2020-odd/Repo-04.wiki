@@ -64,11 +64,11 @@ INTERACTION BETWEEN SYSTEM AND USER
 # Design idea 1
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|||
-|Easy to use|||
-|Hygienic|||
-|Affordable|||
-|Labour saving|||
+|Compatible|-6|mixing of masala with snack is in one container so it is less compatible|
+|Easy to use|-9|every container should be opened manually so it not easy to use|
+|Hygienic|+8|the machine is fully automatic hence it is more hygienic|
+|Affordable|-5|it is highly equiped hence it is not affordable|
+|Labour saving|+4|since the machine is automatic labour savings is more|
 
 # Design idea 2
 |Objectives|Score given|Justification|
