@@ -13,7 +13,6 @@
 # ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 |SL no|Objectives|Weightage|
 |--|--|--|
-
 |1|Easy to use|9|
 |2|Hygienic|8|
 |3|Compatible|6|
