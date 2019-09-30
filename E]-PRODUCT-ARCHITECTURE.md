@@ -1,14 +1,10 @@
 ##  OBJECTIVES:
 
- # *      Compatible.	
-
-#  *     Easy to use.	
-
-#  *     Hygynic. 	
-
-#  *     Affordable
-
-#  *     Labour Saving.
+  *     Compatible.	
+  *     Easy to use.	
+  *     Hygynic. 	
+  *     Affordable
+  *     Labour Saving.
 
 # ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 |SL no|Objectives|Weightage|
