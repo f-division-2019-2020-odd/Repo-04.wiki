@@ -101,4 +101,4 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Affordable|5|it can be afforded since the materials used are of low rate (dc motors,switches..etc..,)|
 |Labour saving|-4|the user cannot depend on machine for entire process of mixing ,it requires some person to serve and dispence|
 
-# Functional tree
+
