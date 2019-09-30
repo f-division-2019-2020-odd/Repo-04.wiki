@@ -27,9 +27,9 @@
 |Hygienic|8|+|0|*|-|
 |Affordable|5|-|++|*|+|
 |Labour saving|4|+|0|*|-|
-|+ score||5|15|*|15|
-|- score||-15|-4|*|-7|
-|Total score||-10|11|0*|8|
+|+ score||12|15|*|15|
+|- score||-20|-4|*|-7|
+|Total score||-8|11|0*|8|
 
 ### The best idea selected is  ## DESIGN 3
 
