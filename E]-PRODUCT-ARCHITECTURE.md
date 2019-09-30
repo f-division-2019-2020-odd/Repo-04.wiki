@@ -66,7 +66,7 @@
 |Objectives|Score given|Justification|
 |--|--|--|
 |Compatible|+6|it has separate chambers for dispencing of snacks and masalas it is compatible withwhich both work together without problems|
-|Easy to use|+9||
+|Easy to use|+9|it has switches to work which is easy to handle and easily satisfy the user|
 |Hygienic|-8||
 |Affordable|5||
 |Labour saving|-4||
