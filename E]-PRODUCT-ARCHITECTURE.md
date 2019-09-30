@@ -47,7 +47,7 @@
 # Design idea 2
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|-4||
+|Compatible|-4|This design consists of two separate containers which is compatible|
 |Easy to use|9|Its complete structure makes it more easy to use|
 |Hygienic|0|The machine will hygienic because it contains separate containers|
 |Affordable|6|The sensors and controllers are chosen to minimal its cost.|
