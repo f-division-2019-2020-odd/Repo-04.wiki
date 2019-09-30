@@ -6,6 +6,36 @@
   *     Affordable
   *     Labour Saving.
 
+INTERACTION BETWEEN SYSTEM AND USER
+
+>SWITCHING ON THE SYSTEM
+
+|USER ACTION|SYSTEM ACTION|
+|-----------|-------------|
+|Connect the plug to the socket	||
+|Switch on the system|	Machine starts|
+||Gives signal to add the mixing components|
+
+>MIXING
+
+|USER ACTION|SYSTEM ACTION|
+|-----------|-------------|
+|User adds the unmixed snack|Sensing the maximum weight|
+|User sets the ratio of spices|	Analysis the input|
+||Mixes the spices as the command given|
+||Separates the unmixed spices|
+
+>OUT-TAKE PROCESS
+
+|USER ACTION|SYSTEM ACTION|
+|-----------|-------------|
+||Gives signal after mixing|
+||Mixed snacks comes out|
+|Collects the snack||	
+|Shuts down the machine	|Machine gets off|
+|Cleans the machine||
+
+
 # ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 |SL no|Objectives|Weightage|
 |--|--|--|
