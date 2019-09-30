@@ -52,14 +52,14 @@ INTERACTION BETWEEN SYSTEM AND USER
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|--|
-|Compatible|6|-|+|Datum|+|
-|Easy to use|9|-|+|Datum|+|
-|Hygienic|8|+|--|Datum|-|
-|Affordable|5|-|++|Datum|+|
-|Labour saving|4|+|-|Datum|-|
-|+ score||12|25|*|20|
-|- score||-20|-20|*|-12|
-|Total score||-8|5|*|8|
+|Compatible|6|-|+|+|Datum|
+|Easy to use|9|-|+|+|datum|
+|Hygienic|8|+|--|-|datum|
+|Affordable|5|-|++|+|datum|
+|Labour saving|4|+|-|-|datum|
+|+ score||12|25|20||
+|- score||-20|-20|-12||
+|Total score||-8|5|8||
 
 ### The best idea selected is  ## DESIGN 3
 
