@@ -68,7 +68,7 @@ INTERACTION BETWEEN SYSTEM AND USER
 # Design idea 1
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|-6|mixing of masala with snack is in one container so it is less compatible|
+|Compatible|-6|dispencing of snacks and masalas are through different containers but its too complicated|
 |Easy to use|-9|every container should be opened manually so it not easy to use|
 |Hygienic|+8|the machine is fully automatic hence it is more hygienic|
 |Affordable|-5|it is highly equiped hence it is not affordable|
