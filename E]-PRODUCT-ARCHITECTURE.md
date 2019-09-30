@@ -65,7 +65,7 @@
 # Design idea 4
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|+6||
+|Compatible|+6|it has separate chambers for dispencing of snacks and masalas it is compatible withwhich both work together without problems|
 |Easy to use|+9||
 |Hygienic|-8||
 |Affordable|5||
