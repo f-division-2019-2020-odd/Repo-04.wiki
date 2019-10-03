@@ -107,4 +107,10 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Affordable|0|This machine involves the DC motors and timers as actuators for squencing.|
 |Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
 
+IDENTIFIED LIST OF SUBSYSTEMS:
+1.INPUT UNIT.
+2.STORAGE UNIT.
+3.DISPENCING UNIT.
+4.MIXING UNIT.
+5.NOTIFYING.
 
