@@ -148,8 +148,10 @@ IDENTIFIED LIST OF SUBSYSTEMS:
 |Spatial|No|Yes|Yes|No|
 
 4. NOTIFICATION:
-Input unit	Mixing unit	Dispensing unit
-Energy	No	Yes	No
-Material	No	No	No
-Data	No	Yes	No
-Spatial	No	No	No
+
+||Input unit|Mixing unit|Storing unit|Dispensing unit|
+|--|--|--|--|--|
+|Energy|No|Yes||No|
+|Material|No|No||No|
+|Data|No|Yes||No|
+|Spatial|No|No||No|
