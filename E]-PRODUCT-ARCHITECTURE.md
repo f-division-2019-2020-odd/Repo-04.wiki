@@ -104,11 +104,15 @@ INTERACTION BETWEEN SYSTEM AND USER
 
 ### IDENTIFIED LIST OF SUBSYSTEMS:
 
-# Indentifed list of subsystems:
+
 1.Storage unit(STORAGE UNIT)
+
 2.User choice unit (INPUT UNIT)
+
 3.Dispencing of snacks and masala.(DISPENCING UNIT)
+
 3.Addition and masala mixing unit.(MIXING UNIT)
+
 4.Notification unit.(NOTIFICATION UNIT)
 
 
