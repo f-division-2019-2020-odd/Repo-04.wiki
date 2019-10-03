@@ -128,6 +128,15 @@ Data interactions: Signals (tactile, acoustic, electrical, visual, etc.) that mu
 
 Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the subsystems.
 
+1.STORING UNIT
+
+||Input unit|Dispencing unit|Mixing unit|Notification|
+|--|--|--|--|--|
+|Energy|No|Yes|No|No|
+|Material|No|Yes|Yes|No|
+|Data|No|No|No|Yes|
+|Spatial|No|Yes|Yes|No|
+
 
 1. INPUT UNIT:
 
