@@ -57,11 +57,11 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Hygienic|8|+|--|-|Datum|
 |Affordable|5|-|++|+|Datum|
 |Labour saving|4|+|-|-|Datum|
-|+ score||12|25|20||
-|- score||-20|-20|-12||
-|Total score||-8|5|8||
+|+ score||12|25|20|0|
+|- score||-20|-20|-12|0|
+|Total score||-8|5|8|0|
 
-### The best idea selected is  ## DESIGN 3
+## The best idea selected is  DESIGN 3
 
 # JUSTIFICATION:
 
@@ -70,7 +70,7 @@ INTERACTION BETWEEN SYSTEM AND USER
 |--|--|--|
 |Compatible|-6|dispencing of snacks and masalas are through different containers but its too complicated|
 |Easy to use|-9|every container should be opened manually so it not easy to use|
-|Hygienic|+8|the machine is fully automatic hence it is more hygienic|
+|Hygienic|+8|the machine is automatic in terms of mixing part hence it is more hygienic|
 |Affordable|-5|it is highly equiped hence it is not affordable|
 |Labour saving|+4|since the machine is automatic labour savings is more|
 
@@ -79,19 +79,19 @@ INTERACTION BETWEEN SYSTEM AND USER
 |--|--|--|
 |Compatible|+6|This design consists of two separate containers which is compatible|
 |Easy to use|+9|Its complete structure makes it more easy to use|
-|Hygienic|-16|The machine will hygienic because it contains separate containers|
+|Hygienic|-16|The machine will be hygienic because it contains separate containers|
 |Affordable|+10|The sensors and controllers are chosen to minimal its cost.|
 |Labour saving|-4|This design reduces labour hard work|
 
 # Design idea 3
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|+6|it has separate chambers for dispencing of snacks and masalas it is compatible withwhich both work together without problems.|
+|Compatible|+6|it has separate chambers for dispencing of snacks and masalas,it is compatible with which both work together without problems.|
 |Easy to use|+9|it has switches to work which is easy to handle and easily satisfy the user.|
-|Hygienic|-8|the user hands is used which may reduce the hygienity of snacks .|
+|Hygienic|-8|the user hands is used which may reduce the hygienity of snacks.|
 |Affordable|5|it can be afforded since the materials used are of low rate (dc motors,switches..etc..,).|
-|Labour saving|-4|the user cannot depend on machine for entire process of mixing ,it requires some person to serve and dispence.|
-
+|Labour saving|-4|the user cannot depend on machine for entire process of mixing,it requires some person to serve and dispence.|
+ 
 # Design idea 4
 |Objectives|Score given|Justification|
 |--|--|--|
