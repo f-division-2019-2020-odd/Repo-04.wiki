@@ -119,7 +119,9 @@ PUGH Chart:
 4.Notification unit.(NOTIFICATION UNIT)
 
 SYSTEM INTERACTION DETAILS TABLE:
+
 Interaction details:
+
 Material interactions: Solids, Liquids and gases that flow from one subsystem to next.
 
 Energy interactions: Energies that must be transmitted or shielded between subsystems.
@@ -132,13 +134,13 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 
 ||Input unit|Dispencing unit|Mixing unit|Notification|
 |--|--|--|--|--|
-|Energy|No|Yes|No|No|
-|Material|No|Yes|Yes|No|
-|Data|No|No|No|Yes|
-|Spatial|No|Yes|Yes|No|
+|Energy|No|No|No|No|
+|Material|No|No|No|No|
+|Data|No|No|No|No|
+|Spatial|No|Yes|No|Yes|
 
 
-1. INPUT UNIT:
+2. INPUT UNIT:
 
 ||Storing unit|Dispensing unit|Mixing unit|Notification|
 |--|--|--|--|--|
@@ -147,7 +149,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Data|No|Yes|No|No|
 |Spatial|No|No|No|No|
 
-2. DISPENSING UNIT:
+3. DISPENSING UNIT:
 
 ||Input unit|Storing unit|Mixing unit|Notification|
 |--|--|--|--|--|
@@ -156,7 +158,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Data|Yes|No|No|Yes|
 |Spatial|No|No|Yes|No|
 
-3. MIXING UNIT:
+4. MIXING UNIT:
 
 ||Input unit|Storing unit|Dispensing unit|Notification|
 |--|--|--|--|--|
@@ -165,7 +167,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Data|No|No|No|Yes|
 |Spatial|No|Yes|Yes|No|
 
-4. NOTIFICATION:
+5. NOTIFICATION:
 
 ||Input unit|Mixing unit|Storing unit|Dispensing unit|
 |--|--|--|--|--|
