@@ -121,11 +121,14 @@ IDENTIFIED LIST OF SUBSYSTEMS:
 
 
 1. INPUT UNIT:
-Dispensing unit	Mixing unit	Notification
-Energy	Yes	No	No
-Material	No	No	No
-Data	Yes	No	No
-Spatial	No	No	No
+
+||Storing unit|Dispensing unit|Mixing unit|Notification|
+|--|--|--|--|--|
+|Energy||Yes|No|No|
+|Material||No|No|No|
+|Data||Yes|No|No|
+|Spatial||No|No|No|
+
 2. DISPENSING UNIT:
 Input unit	Mixing unit	Notification
 Energy	Yes	No	No
