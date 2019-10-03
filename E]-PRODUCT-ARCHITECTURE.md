@@ -130,11 +130,14 @@ IDENTIFIED LIST OF SUBSYSTEMS:
 |Spatial||No|No|No|
 
 2. DISPENSING UNIT:
-Input unit	Mixing unit	Notification
-Energy	Yes	No	No
-Material	No	Yes	No
-Data	Yes	No	Yes
-Spatial	No	Yes	No
+
+||Input unit|Storing unit|Mixing unit|Notification|
+|--|--|--|--|--|
+|Energy|Yes||No|No|
+|Material|No||Yes|No|
+|Data|Yes||No|Yes|
+|Spatial|No||Yes|No|
+
 3. MIXING UNIT:
 
 ||Input unit|Storing unit|Dispensing unit|Notification|
