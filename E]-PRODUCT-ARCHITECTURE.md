@@ -1,4 +1,4 @@
-OBJECTIVES:
+## OBJECTIVES:
 
   *     Compatible.	
   *     Easy to use.	
@@ -9,7 +9,7 @@ OBJECTIVES:
 
 
 
-INTERACTION BETWEEN SYSTEM AND USER
+### INTERACTION BETWEEN SYSTEM AND USER
 
 >SWITCHING ON THE SYSTEM
 
@@ -38,7 +38,7 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Shuts down the machine	|Machine gets off|
 |Cleans the machine||
 
-ASSIGNING WEIGHTS FOR THE OBJECTIVES:
+## ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 
 |SL no|Objectives|Weightage|
 |--|--|--|
@@ -48,7 +48,7 @@ ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 |4|Affordable|5|
 |5|Labour saving|4|
 
-PUGH Chart:
+## PUGH Chart:
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|--|
@@ -63,7 +63,7 @@ PUGH Chart:
 
 ## The best idea selected is  DESIGN 3
 
-# JUSTIFICATION:
+## # JUSTIFICATION:
 
 # Design idea 1
 |Objectives|Score given|Justification|
@@ -118,7 +118,7 @@ PUGH Chart:
 
 4.Notification unit.(NOTIFICATION UNIT)
 
-SYSTEM INTERACTION DETAILS TABLE:
+## SYSTEM INTERACTION DETAILS TABLE:
 
 Interaction details:
 
