@@ -51,7 +51,7 @@ DESIGN 1:
 * ribbon blender
 * Vas container.
 * wireless connection
-* .
+* alarm beep.
 
 DESIGN2:
 
