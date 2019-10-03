@@ -132,7 +132,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 
 1.STORING UNIT
 
-||Input unit|Dispencing unit|Mixing unit|Notification|
+||Input unit|Dispensing unit|Mixing unit|Notification|
 |--|--|--|--|--|
 |Energy|No|No|No|No|
 |Material|No|No|No|No|
@@ -140,9 +140,9 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |Spatial|No|Yes|No|Yes|
 
 
-2. INITIALIZATION OF MACHINE :
+2. INPUT UNIT :
 
-||Storing unit|Subsystem 2|Subsystem 3|Subsystem 4|
+||Storing unit|Dispensing unit|Mixing unit|Notification|
 |--|--|--|--|--|
 |Energy|Yes|Yes|No|No|
 |Material|Yes|No|No|No|
