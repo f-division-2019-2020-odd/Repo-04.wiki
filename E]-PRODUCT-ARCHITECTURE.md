@@ -134,12 +134,12 @@ Data	Yes	No	Yes
 Spatial	No	Yes	No
 3. MIXING UNIT:
 
-||Input unit|Dispensing unit|Notification|
-|--|--|--|--|
-|Energy|No|No|No|
-|Material|No|Yes|No|
-|Data|No|No|Yes|
-|Spatial|No|Yes|No|
+||Input unit|Storing unit|Dispensing unit|Notification|
+|--|--|--|--|--|
+|Energy|No||No|No|
+|Material|No||Yes|No|
+|Data|No||No|Yes|
+|Spatial|No||Yes|No|
 
 4. NOTIFICATION:
 Input unit	Mixing unit	Dispensing unit
