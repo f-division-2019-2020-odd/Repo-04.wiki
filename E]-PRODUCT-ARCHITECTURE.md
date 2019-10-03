@@ -124,28 +124,28 @@ IDENTIFIED LIST OF SUBSYSTEMS:
 
 ||Storing unit|Dispensing unit|Mixing unit|Notification|
 |--|--|--|--|--|
-|Energy||Yes|No|No|
-|Material||No|No|No|
-|Data||Yes|No|No|
-|Spatial||No|No|No|
+|Energy|Yes|Yes|No|No|
+|Material|Yes|No|No|No|
+|Data|No|Yes|No|No|
+|Spatial|No|No|No|No|
 
 2. DISPENSING UNIT:
 
 ||Input unit|Storing unit|Mixing unit|Notification|
 |--|--|--|--|--|
-|Energy|Yes||No|No|
-|Material|No||Yes|No|
-|Data|Yes||No|Yes|
-|Spatial|No||Yes|No|
+|Energy|Yes|Yes|No|No|
+|Material|No|No|Yes|No|
+|Data|Yes|No|No|Yes|
+|Spatial|No|No|Yes|No|
 
 3. MIXING UNIT:
 
 ||Input unit|Storing unit|Dispensing unit|Notification|
 |--|--|--|--|--|
-|Energy|No||No|No|
-|Material|No||Yes|No|
-|Data|No||No|Yes|
-|Spatial|No||Yes|No|
+|Energy|No|Yes|No|No|
+|Material|No|Yes|Yes|No|
+|Data|No|No|No|Yes|
+|Spatial|No|Yes|Yes|No|
 
 4. NOTIFICATION:
 Input unit	Mixing unit	Dispensing unit
