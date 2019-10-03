@@ -103,6 +103,8 @@ PUGH Chart:
 
 ### CLUSTERING OF SUBSYSTEMS
 
+![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/sfffffff1111.png?raw=true)
+
 ### IDENTIFIED LIST OF SUBSYSTEMS:
 
 
