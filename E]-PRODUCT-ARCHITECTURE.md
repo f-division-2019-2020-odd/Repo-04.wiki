@@ -151,7 +151,7 @@ IDENTIFIED LIST OF SUBSYSTEMS:
 
 ||Input unit|Mixing unit|Storing unit|Dispensing unit|
 |--|--|--|--|--|
-|Energy|No|Yes||No|
-|Material|No|No||No|
-|Data|No|Yes||No|
-|Spatial|No|No||No|
+|Energy|No|Yes|Yes|No|
+|Material|No|No|Yes|No|
+|Data|No|Yes|No|No|
+|Spatial|No|No|No|No|
