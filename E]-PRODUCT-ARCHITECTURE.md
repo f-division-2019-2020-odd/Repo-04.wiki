@@ -6,15 +6,8 @@
   *     Affordable
   *     Labour Saving.
 
-CLUSTERING OF SUB FUNCTIONS
 
-![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/2subf.png?raw=true)
 
-# Indentifed list of subsystems:
-1.Storage unit
-2.User choice unit 
-3.Addition and masala mixing unit.
-4.Notification unit.
 
 INTERACTION BETWEEN SYSTEM AND USER
 
@@ -107,17 +100,16 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Affordable|0|This machine involves the DC motors and timers as actuators for squencing.|
 |Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
 
-IDENTIFIED LIST OF SUBSYSTEMS:
+### CLUSTERING OF SUBSYSTEMS
 
-1.INPUT UNIT.
+### IDENTIFIED LIST OF SUBSYSTEMS:
 
-2.STORYING UNIT.
-
-3.DISPENCING UNIT.
-
-4.MIXING UNIT.
-
-5.NOTIFYING.
+# Indentifed list of subsystems:
+1.Storage unit(STORAGE UNIT)
+2.User choice unit (INPUT UNIT)
+3.Dispencing of snacks and masala.(DISPENCING UNIT)
+3.Addition and masala mixing unit.(MIXING UNIT)
+4.Notification unit.(NOTIFICATION UNIT)
 
 
 1. INPUT UNIT:
