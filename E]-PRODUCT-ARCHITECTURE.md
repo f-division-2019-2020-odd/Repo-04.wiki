@@ -108,10 +108,15 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
 
 IDENTIFIED LIST OF SUBSYSTEMS:
-1.STORING UNIT.
-2.INPUT UNIT.
+
+1.INPUT UNIT.
+
+2.STORYING UNIT.
+
 3.DISPENCING UNIT.
+
 4.MIXING UNIT.
+
 5.NOTIFYING.
 
 
