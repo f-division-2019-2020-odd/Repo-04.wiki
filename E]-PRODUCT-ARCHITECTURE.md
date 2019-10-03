@@ -1,4 +1,4 @@
-##  OBJECTIVES:
+OBJECTIVES:
 
   *     Compatible.	
   *     Easy to use.	
@@ -38,8 +38,8 @@ INTERACTION BETWEEN SYSTEM AND USER
 |Shuts down the machine	|Machine gets off|
 |Cleans the machine||
 
+ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 
-# ASSIGNING WEIGHTS FOR THE OBJECTIVES:
 |SL no|Objectives|Weightage|
 |--|--|--|
 |1|Compatible|6|
@@ -48,7 +48,8 @@ INTERACTION BETWEEN SYSTEM AND USER
 |4|Affordable|5|
 |5|Labour saving|4|
 
-# PUGH Chart:
+PUGH Chart:
+
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|--|
 |Compatible|6|-|+|+|Datum|
@@ -94,11 +95,11 @@ INTERACTION BETWEEN SYSTEM AND USER
 # Design idea 4
 |Objectives|Score given|Justification|
 |--|--|--|
-|Compatible|0|This machine is having two containers for masalas as well as popcorn which is compatible with the mixing or the coating pan.|
-|Easy to use|0|initially manual buttons are used for interactions and then mechanically the further interactions are carried out. |
-|Hygienic|0|The machine will be hygienic as there is no contact of human hands in the snacks masala mixing process,provided the containers are maintained clean.|
-|Affordable|0|This machine involves the DC motors and timers as actuators for squencing.|
-|Labour saving|0|The machine is designed in a manner which has no human efforts to be done.|
+|Compatible|0|Datum.|
+|Easy to use|0|Datum.|
+|Hygienic|0|Datum.|
+|Affordable|0|Datum.|
+|Labour saving|0|Datum.|
 
 ### CLUSTERING OF SUBSYSTEMS
 
