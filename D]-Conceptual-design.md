@@ -51,7 +51,7 @@ DESIGN 1:
 * ribbon blender
 * Vas container.
 * wireless connection
-* Blinking of light.
+* .
 
 DESIGN2:
 
@@ -64,8 +64,8 @@ DESIGN2:
 
 Design3:
 ![d3](https://raw.githubusercontent.com/f-division-2019-2020-odd/Repo-04/master/IMG_3198.jpg)
-* Remote control.
-* buttons
+* switches.
+* light blinking.
 * Masala containers.
 * Coating pan
 
@@ -73,7 +73,7 @@ DESIGN 4
 
 # ![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20190929_221237%20(2).JPG?raw=true)
 
-* Cone blender.
-* storage in a bowl
-* dispensing through sprayer
+* Remote control.
+* storage in a bowl.
+* dispensing through sprayer.
 * LEDs
