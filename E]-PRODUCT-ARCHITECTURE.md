@@ -10,6 +10,12 @@ CLUSTERING OF SUB FUNCTIONS
 
 ![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/2subf.png?raw=true)
 
+Indentifed list of subsystems:
+1.Storage unit
+2.User choice unit 
+3.Addition and masala mixing unit.
+4.Notification unit.
+
 INTERACTION BETWEEN SYSTEM AND USER
 
 >SWITCHING ON THE SYSTEM
