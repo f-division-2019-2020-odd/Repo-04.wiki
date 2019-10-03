@@ -142,7 +142,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 
 2. INITIALIZATION OF MACHINE :
 
-|Storing unit|Subsystem 2|Subsystem 3|Subsystem 4|
+||Storing unit|Subsystem 2|Subsystem 3|Subsystem 4|
 |--|--|--|--|--|
 |Energy|Yes|Yes|No|No|
 |Material|Yes|No|No|No|
