@@ -138,7 +138,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |--|--|--|--|--|
 |Energy|No|No|No|No|
 |Material|No|No|No|No|
-|Data|No|No|No|No|
+|Data|yes|No|No|No|
 |Spatial|No|Yes|No|Yes|
 
 
