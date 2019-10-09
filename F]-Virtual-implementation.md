@@ -2,7 +2,8 @@
 |Sl no|Part name|Material|Description|Quantity|Fabrication process|
 |--|--|--|--|--|--|
 |1|Power|Battery|9v|1||
-|2|Resistor|
+|2|Resistor||470 ohm||
+|3|
 
 
 
