@@ -4,7 +4,7 @@
 |1|Microcontroller|Arduino|mega|1||
 |2|Resistor||220 ohm|1||
 |3|Led|||1||
-|4|jumper wire|||3||
+|4|jumper wire|||18||
 |5|Dc motor|||1||
 
 
