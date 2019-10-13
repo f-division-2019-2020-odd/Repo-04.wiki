@@ -15,7 +15,7 @@
 
 |USER ACTION|SYSTEM ACTION|
 |-----------|-------------|
-|Connect the plug to the socket	||
+|Connect the Keypad to the arduino	||
 |Switch on the system|	Machine starts|
 ||Gives signal to add the mixing components|
 
