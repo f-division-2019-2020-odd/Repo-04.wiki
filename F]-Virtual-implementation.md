@@ -6,6 +6,7 @@
 |3|Led|||1||
 |4|jumper wire|||1||
 
-
+# Subsystem 1-
+# Subsystem 2-Rotation of pan
 
 # Subsystem 4-Notification
