@@ -6,7 +6,8 @@
 |3|Led|||1||
 |4|jumper wire|||18||
 |5|Dc motor|||1||
-
+|6|H bridge motor driver||L293D|1||
+|7|Potentiometer|||1||
 
 # Subsystem 1-
 # Subsystem 2-Rotation of pan
