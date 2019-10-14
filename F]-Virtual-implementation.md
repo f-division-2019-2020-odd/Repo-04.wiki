@@ -10,6 +10,9 @@
 |7|Potentiometer|||1||
 
 # Subsystem 1-
+
+![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/dispe.jpg?raw=true)
+
 # Subsystem 2-Rotation of pan
 ![circuit](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/Copy%20of%20Run%20and%20Control%20DC-Motor%20by%20using%20H-bridge%20Motor%20Driver%20%5BL293D%5D%20in%20Arduino.png)
 
