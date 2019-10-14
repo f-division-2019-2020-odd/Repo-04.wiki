@@ -64,7 +64,7 @@ DESIGN2:
 
 Design3:
 
-![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-10-03%20at%2023.48.48.jpeg?raw=true)
+![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/design33333333333.JPG?raw=true)
 
 * switches.
 * light blinking.
