@@ -1,7 +1,7 @@
 # Bill Of Material
 |Sl no|Part name|Material|Description|Quantity|Fabrication process|
 |--|--|--|--|--|--|
-|1|Microcontroller|Arduino|mega|1||
+|1|Microcontroller|Arduino|uno|1||
 |2|Resistor||220 ohm|1||
 |3|Led|||1||
 |4|jumper wire|||18||
