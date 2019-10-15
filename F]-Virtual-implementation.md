@@ -11,12 +11,12 @@
 |8|Battery||5 volts|1||
 |9|Servo motor||9 gms|7||
 |10|Tray|Foam sheet|(35cm*45cm*5cm)|1|Cutting|
-|11|Stands|Foam sheet|30 cm|2||
-|12|Robber bands||long|3||
+|11|Stands|plywood|5cm thick and 90cm height|2|forming frame of machine|
+|12|Rubber bands||long|3||
 |13|Handle|Acrylic sheet||1|
 |14|Nuts|||44||
 |15|Bolts|||44||
-|16|L clamps|||8||
+|16|L clamps|||16||
 |17|Cone|Aluminium foil||1|blending|
 |18|Hinges|||3||
 |19|Cylindrical container|Plastic|40cm*25cm|1|holding snacks|
