@@ -2,8 +2,8 @@
 |Sl no|Part name|Material|Description|Quantity|Fabrication process|
 |--|--|--|--|--|--|
 |1|Microcontroller|Arduino|UNO|1||
-|2|Resistor||220 ohm|1||
-|3|Led|||1||
+|2|Resistor||220 ohm|2||
+|3|Led|||2||
 |4|jumper wire|||18||
 |5|Dc motor||30 rpm|1||
 |6|H bridge motor driver||L293D|1||
