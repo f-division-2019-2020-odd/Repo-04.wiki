@@ -4,7 +4,7 @@
 |1|Microcontroller|Arduino|UNO|1||
 |2|Resistor||220 ohm|2||
 |3|Led|||2||
-|4|jumper wire|||18||
+|4|jumper wire|||20||
 |5|Dc motor||30 rpm|1||
 |6|H bridge motor driver||L293D|1||
 |7|Potentiometer|||1||
