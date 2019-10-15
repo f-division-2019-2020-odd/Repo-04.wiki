@@ -8,6 +8,8 @@
 |5|Dc motor|||1||
 |6|H bridge motor driver||L293D|1||
 |7|Potentiometer|||1||
+|8|Battery||5 volts|1||
+|9|Servo motor|||7||
 
 # Subsystem 1-Input
 
