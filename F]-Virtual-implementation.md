@@ -10,6 +10,13 @@
 |7|Potentiometer|||1||
 |8|Battery||5 volts|1||
 |9|Servo motor|||7||
+|10|Tray|Foam sheet|(35*45*5)cm|1|Cutting|
+|11|Stands|Foam sheet|30 cm|2||
+|12|Robber bands||long|3||
+|13|Handle|Acrylic sheet||1|
+|14|Nuts|||44||
+|15|Bolts|||44||
+|16|L clamps|||8||
 
 # Subsystem 1-Input
 
