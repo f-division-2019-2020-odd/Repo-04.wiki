@@ -27,7 +27,6 @@
 ![](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/notification.png?raw=true)
 
 # Flowchart-
-![j](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/IMG_20191015_123955.jpg)
 
 
 # subsystem 4-Dispencing
