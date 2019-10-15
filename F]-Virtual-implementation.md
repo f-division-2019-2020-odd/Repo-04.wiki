@@ -9,7 +9,7 @@
 |6|H bridge motor driver||L293D|1||
 |7|Potentiometer|||1||
 |8|Battery||5 volts|1||
-|9|Servo motor|||7||
+|9|Servo motor||9 gms|7||
 |10|Tray|Foam sheet|(35*45*5)cm|1|Cutting|
 |11|Stands|Foam sheet|30 cm|2||
 |12|Robber bands||long|3||
