@@ -5,7 +5,7 @@
 |2|Resistor||220 ohm|1||
 |3|Led|||1||
 |4|jumper wire|||18||
-|5|Dc motor|||1||
+|5|Dc motor||30 rpm|1||
 |6|H bridge motor driver||L293D|1||
 |7|Potentiometer|||1||
 |8|Battery||5 volts|1||
