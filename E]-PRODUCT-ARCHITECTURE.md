@@ -137,7 +137,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 ||Input unit|Dispensing unit|Mixing unit|Notification|
 |--|--|--|--|--|
 |Energy|No|No|No|No|
-|Material|No|No|No|No|
+|Material|yes|No|No|No|
 |Data|yes|No|No|No|
 |Spatial|No|Yes|No|Yes|
 
@@ -157,7 +157,7 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |--|--|--|--|--|
 |Energy|Yes|Yes|No|No|
 |Material|No|No|Yes|No|
-|Data|Yes|No|No|Yes|
+|Data|Yes|No|Yes|Yes|
 |Spatial|No|No|Yes|No|
 
 4. MIXING UNIT:
@@ -165,8 +165,8 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 ||Input unit|Storing unit|Dispensing unit|Notification|
 |--|--|--|--|--|
 |Energy|No|Yes|No|No|
-|Material|No|Yes|Yes|No|
-|Data|No|No|No|Yes|
+|Material|Yes|Yes|Yes|No|
+|Data|No|No|Yes|Yes|
 |Spatial|No|Yes|Yes|No|
 
 5. NOTIFICATION:
@@ -175,5 +175,5 @@ Spatial interactions: Geometrical dimensions, degrees of freedom, tolerances and
 |--|--|--|--|--|
 |Energy|No|Yes|Yes|No|
 |Material|No|No|Yes|No|
-|Data|No|Yes|No|No|
-|Spatial|No|No|No|No|
+|Data|Yes|Yes|No|No|
+|Spatial|No|Yes|No|No|
