@@ -17,6 +17,8 @@
 |14|Nuts|||44||
 |15|Bolts|||44||
 |16|L clamps|||8||
+|17|Cone|Aluminium foil||1|blending|
+|18|Hinges|||3||
 
 # Subsystem 1-Input
 
