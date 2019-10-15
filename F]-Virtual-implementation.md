@@ -19,6 +19,12 @@
 |16|L clamps|||8||
 |17|Cone|Aluminium foil||1|blending|
 |18|Hinges|||3||
+|19|Cylindrical container|Plastic|40cm*25cm|1|holding snacks|
+|20|curved blades|plastic cuts of pipes|10cm|4|mixing|
+|21| Rotating Rod|plastic|40cm|1|Rotation|
+
+***
+
 
 # Subsystem 1-Input
 
