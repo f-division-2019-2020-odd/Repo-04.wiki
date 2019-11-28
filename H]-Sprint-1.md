@@ -4,4 +4,9 @@ The fabrication of this subsystem involves the usage of sheet metal to make blad
 # INTERACTION ASPECT DETAILS
 ||Subsystem2|Subsystem|
 |--|--|--|
-|
+|Energy interaction|1|0|
+|Data interaction|1|0|
+|Material interaction|
+|Spatial interaction|
+
+Explanation:Subsystem 1 and 2 are two dependent subsystems,so there will be interactions .Subsystem 1 will mix the masala with popcorn and send the data 
