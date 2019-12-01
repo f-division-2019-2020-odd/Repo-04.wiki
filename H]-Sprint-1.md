@@ -6,8 +6,8 @@ The fabrication of this subsystem involves the usage of sheet metal to make blad
 |--|--|--|
 |Energy interaction|1|0|
 |Data interaction|1|0|
-|Material interaction|
-|Spatial interaction|
+|Material interaction|0|1|
+|Spatial interaction|1|0|
 
 Explanation:Subsystem 1 and 2 are two dependent subsystems,so there will be interactions .Subsystem 1 will mix the masala with popcorn and send the data to subsystem 2 to dispense and also starts the servo motor in subsystem 2.
 
