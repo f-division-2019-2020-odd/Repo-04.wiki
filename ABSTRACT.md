@@ -1,0 +1,2 @@
+# OVERVIEW:
+Our need statement was snacks masala mixing machine. We as a team decided to make popcorn masala mixing machine which helps to mix masala with popcorn automatically. This machine contains 5 servo motors and 1 DC motor. In this 5 servo motors, 3 are used for opening masala container automatically and 1 for popcorn container and another 1 is for final dispensing. DC motor used for mixing. 
