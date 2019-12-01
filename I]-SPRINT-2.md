@@ -4,7 +4,7 @@
 The fabrication plan of this subsystem used is servo motor to dispense the masalas and popcorn. Through potentiometer servo motor will work and dispense masala and popcorn .
 
 # INTERACTION ASPECT :
-|**|**|**|
+||Subsystem 2|Subsystem|
 |--|--|--|
 |Energy interaction|||
 |Data interaction|||
