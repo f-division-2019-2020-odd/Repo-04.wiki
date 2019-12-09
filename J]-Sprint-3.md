@@ -15,3 +15,4 @@ Explanation:
 Subsystem 2 and subsystem 3 are dependent subsystem. So there will be interaction between each other. When mixing will complete, servo motor will be on for dispense masala mixed popcorn. 
 
 # BUILT SUBSYSTEM PICTURE:
+![pic](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-12-09%20at%2011.33.37%20PM.jpeg)
