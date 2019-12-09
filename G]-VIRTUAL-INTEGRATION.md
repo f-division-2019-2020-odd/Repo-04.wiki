@@ -8,6 +8,5 @@
 
 # Subsystem 3:Dispensing2
 
-# Final design:
 
-![P](Repo-04/IMG-20191209-WA0080.jpg)
+# Final design:
