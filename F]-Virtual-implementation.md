@@ -21,6 +21,7 @@
 
 # Motor sizing
 ![t](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-12-10%20at%209.02.51%20AM(2).jpeg)
+![ti](https://github.com/f-division-2019-2020-odd/Repo-04/blob/master/WhatsApp%20Image%202019-12-10%20at%209.02.51%20AM.jpeg)
 
 # Subsystem 1-Input
 
